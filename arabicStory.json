@@ -1,0 +1,4283 @@
+{
+  "start": "act0_1",
+  "nodes": [
+    {
+      "id": "act0_1",
+      "speaker": "Steven",
+      "text": "كان جاكوب ستيفان طفلًا صغيرًا عندما اختفى والده.",
+      "choices": [
+        {
+          "text": "استمرار",
+          "next": "act0_2"
+        }
+      ]
+    },
+    {
+      "id": "act0_2",
+      "speaker": "Steven",
+      "text": "غادر والده ستيفان إلى العمل في أحد الأيام، ولم يعد أبدًا.",
+      "choices": [
+        {
+          "text": "استمرار",
+          "next": "act0_3"
+        }
+      ]
+    },
+    {
+      "id": "act0_3",
+      "speaker": "Steven",
+      "text": "قامت السيدة ماريلان، والدة جاكوب، بإبلاغ الشرطة عن اختفاء زوجها لفترة طويلة.",
+      "choices": [
+        {
+          "text": "استمرار",
+          "next": "act0_4"
+        }
+      ]
+    },
+    {
+      "id": "act0_4",
+      "speaker": "Steven",
+      "text": "مرت الأيام والأسابيع والأشهر دون أي أثر لستيفان.",
+      "choices": [
+        {
+          "text": "استمرار",
+          "next": "act0_5"
+        }
+      ]
+    },
+    {
+      "id": "act0_5",
+      "speaker": "Steven",
+      "text": "استمرت الشرطة في التحقيق في اختفائه المفاجئ، لكنها في النهاية استنتجت أنه قد توفي، رغم عدم العثور على جثته.",
+      "choices": [
+        {
+          "text": "استمرار",
+          "next": "act0_6"
+        }
+      ]
+    },
+    {
+      "id": "act0_6",
+      "speaker": "Steven",
+      "text": "مع مرور الوقت، استطاع جاكوب التأقلم مع غياب والده، وساعده صغر سنه على المضي قدمًا.",
+      "choices": [
+        {
+          "text": "استمرار",
+          "next": "act0_7"
+        }
+      ]
+    },
+    {
+      "id": "act0_7",
+      "speaker": "Steven",
+      "text": "لكن ذلك لم يهيئه لفقدان والدته.",
+      "choices": [
+        {
+          "text": "استمرار",
+          "next": "act0_8"
+        }
+      ]
+    },
+    {
+      "id": "act0_8",
+      "speaker": "Steven",
+      "text": "بعد 20 عامًا، تلقى ذلك الصبي اتصالًا هاتفيًا من المستشفى.",
+      "choices": [
+        {
+          "text": "استمرار",
+          "next": "act0_9"
+        }
+      ]
+    },
+    {
+      "id": "act0_9",
+      "speaker": "Steven",
+      "text": "أخبروه أن والدته قد توفيت لأسباب طبيعية.",
+      "choices": [
+        {
+          "text": "استمرار",
+          "next": "act0_10"
+        }
+      ]
+    },
+    {
+      "id": "act0_10",
+      "speaker": "Steven",
+      "text": "كان الصبي محطمًا ولم يستطع التأقلم مع الأمر.",
+      "choices": [
+        {
+          "text": "استمرار",
+          "next": "act0_11"
+        }
+      ]
+    },
+    {
+      "id": "act0_11",
+      "speaker": "Steven",
+      "text": "كانت والدته هي العائلة الوحيدة التي يملكها.",
+      "choices": [
+        {
+          "text": "استمرار",
+          "next": "act0_12"
+        }
+      ]
+    },
+    {
+      "id": "act0_12",
+      "speaker": "Steven",
+      "text": "أو على الأقل هذا ما كان يظنه.",
+      "choices": [
+        {
+          "text": "استمرار",
+          "next": "act0_13"
+        }
+      ]
+    },
+    {
+      "id": "act0_13",
+      "speaker": "Steven",
+      "text": "أنا، ستيفن ماكيافيل، أعتبر نفسي جزءًا من عائلة ستيفان.",
+      "choices": [
+        {
+          "text": "استمرار",
+          "next": "act0_14"
+        }
+      ]
+    },
+    {
+      "id": "act0_14",
+      "speaker": "Steven",
+      "text": "أنا محامي عائلة ستيفان.",
+      "choices": [
+        {
+          "text": "استمرار",
+          "next": "act0_15"
+        }
+      ]
+    },
+    {
+      "id": "act0_15",
+      "speaker": "Steven",
+      "text": "أو على الأقل، هكذا سأقدم نفسي.",
+      "choices": [
+        {
+          "text": "استمرار",
+          "next": "chat_start"
+        }
+      ]
+    },
+    {
+      "id": "chat_start",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "مرحبًا جاكوب، أنا ستيفن. التقينا في جنازة السيدة ماريلان قبل بضعة أيام.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_1"
+        }
+      ]
+    },
+    {
+      "id": "act1_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "مرحبًا ستيفن.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_2"
+        }
+      ]
+    },
+    {
+      "id": "act1_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هل كل شيء على ما يرام؟",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_3"
+        }
+      ]
+    },
+    {
+      "id": "act1_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "نعم. أحتاج فقط لمناقشة أمر مهم معك، إذا كان ذلك مناسبًا؟",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_choice1"
+        }
+      ]
+    },
+    {
+      "id": "act1_choice1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "نعم، بالطبع.",
+      "choices": [
+        {
+          "text": "هناك شيء لم تخبرك به والدتك.",
+          "next": "act1_p1_1"
+        },
+        {
+          "text": "قبل أن أشرح، أحتاج أن أسألك عن والدك.",
+          "next": "act1_p2_1"
+        },
+        {
+          "text": "هناك أمر لم يُحسم بعد يجب أن نتحدث عنه!",
+          "next": "act1_p3_1"
+        }
+      ]
+    },
+    {
+      "id": "act1_p1_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ماذا تقصد؟",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p1_2"
+        }
+      ]
+    },
+    {
+      "id": "act1_p1_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "والدك لم يكن مجرد صحفي، يا جاكوب.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p1_3"
+        }
+      ]
+    },
+    {
+      "id": "act1_p1_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "كان يمتلك شيئًا لم يظهر أبدًا في حياته العلنية.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p1_4"
+        }
+      ]
+    },
+    {
+      "id": "act1_p1_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ما هو؟",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p1_5"
+        }
+      ]
+    },
+    {
+      "id": "act1_p1_5",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "ملكية... بعيدة وهادئة.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p1_6"
+        }
+      ]
+    },
+    {
+      "id": "act1_p1_6",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "أعتقد أنها كانت مرتبطة بأنشطته البحثية.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p1_7"
+        }
+      ]
+    },
+    {
+      "id": "act1_p1_7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "بحث...؟ والدتي لم تذكر شيئًا عن أي بحث.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_merge"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ماذا عنه؟",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p2_2"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "هل سبق أن ذكر أنه يفصل عمله عن المنزل؟ مكان يمكنه فيه \"التركيز\"؟",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p2_3"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لا أظن ذلك!",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p2_4"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لكنه كان يسافر كثيرًا، على حد ما أتذكر.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p2_5"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_5",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "هل تعرف إلى أين كان يسافر؟",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p2_6"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_6",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "هل كان يقيم في مكان معين بشكل متكرر؟ نفس المدينة، نفس المبنى؟",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p2_7"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لا أتذكر.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p2_8"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_8",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "لا بأس.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p2_9"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_9",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "مؤخرًا، عثرت على مستندات تشير إلى أصل ثانوي مرتبط بعمله.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p2_10"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_10",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "أحاول معرفة ما إذا كان قد تم إخبارك به من قبل.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_merge"
+        }
+      ]
+    },
+    {
+      "id": "act1_p3_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "غير منتهٍ؟ ماذا تقصد؟",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_merge"
+        }
+      ]
+    },
+    {
+      "id": "act1_merge",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "أثناء مراجعة التركة، صادفت إشارة إلى أصل غير مُعلن مرتبط بوالدك.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_merge2"
+        }
+      ]
+    },
+    {
+      "id": "act1_merge2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "يبدو أنه تم نقله بشكل غير رسمي إلى والدتك بعد اختفائه. ومع وفاتها… ينتقل إليك قانونيًا الآن.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_merge3"
+        }
+      ]
+    },
+    {
+      "id": "act1_merge3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "غير مُعلن؟ إذا لم يكن هناك عنوان، كيف سنجده؟",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_merge4"
+        }
+      ]
+    },
+    {
+      "id": "act1_merge4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "لهذا أحتاج أن أعرف ما تتذكره.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_merge5"
+        }
+      ]
+    },
+    {
+      "id": "act1_merge5",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "ربما ذكر والدك شيئًا لك.",
+      "choices": [
+        {
+          "text": "فكر جيدًا. حتى التفاصيل الصغيرة مهمة.",
+          "next": "act1_mem1"
+        },
+        {
+          "text": "هل كان هناك مكان كانت والدتك تكره ذهابه إليه؟",
+          "next": "act1_mem2"
+        },
+        {
+          "text": "هل كان يغادر في أوقات غريبة؟",
+          "next": "act1_mem3"
+        }
+      ]
+    },
+    {
+      "id": "act1_mem1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لم يذكر أي شيء أبدًا!",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_mem1_1"
+        }
+      ]
+    },
+    {
+      "id": "act1_mem1_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لكنه كان دائمًا يضطر للذهاب إلى العمل. بالكاد كنت أراه.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_mem1_2"
+        }
+      ]
+    },
+    {
+      "id": "act1_mem1_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "هل تعرف المنطقة التي كان يعمل فيها؟",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_1"
+        }
+      ]
+    },
+
+    {
+      "id": "act1_mem2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "نعم! أتذكر أنني ذهبت إلى هناك عندما كنت أصغر.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_mem2_1"
+        }
+      ]
+    },
+    {
+      "id": "act1_mem2_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "كان بعيدًا جدًا عن المنزل.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_mem2_2"
+        }
+      ]
+    },
+
+    {
+      "id": "act1_mem2_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "“ذلك المكان”... هل تتذكر أي شيء؟ لافتة؟ طريق؟",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_1"
+        }
+      ]
+    },
+
+    {
+      "id": "act1_mem3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ليس حقًا، بالكاد أتذكر!",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_mem3_1"
+        }
+      ]
+    },
+    {
+      "id": "act1_mem3_1",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "عندما كان والدك يعود من العمل، هل كانت له رائحة معينة؟ دخان؟ بحر؟ حجر رطب؟",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_1"
+        }
+      ]
+    },
+    {
+      "id": "act1_converge_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لا أعلم، لكنني أتذكر شيئًا واحدًا!",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_2"
+        }
+      ]
+    },
+    {
+      "id": "act1_converge_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "كان هناك منزل قديم خارج المدينة.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_3"
+        }
+      ]
+    },
+    {
+      "id": "act1_converge_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "بالقرب من... طريق رافينهيل.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_4"
+        }
+      ]
+    },
+    {
+      "id": "act1_converge_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "طريق رافينهيل.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_5"
+        }
+      ]
+    },
+    {
+      "id": "act1_converge_5",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "قد يكون هذا هو المكان.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_6"
+        }
+      ]
+    },
+    {
+      "id": "act1_converge_6",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "هل يمكنك الذهاب إلى هناك؟",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_7"
+        }
+      ]
+    },
+    {
+      "id": "act1_converge_7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "الآن؟",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_8"
+        }
+      ]
+    },
+    {
+      "id": "act1_converge_8",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "إذا كنت قادرًا على ذلك.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_9"
+        }
+      ]
+    },
+    {
+      "id": "act1_converge_9",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "حسنًا... سأذهب.",
+      "choices": [
+        { "text": "next", "next": "act2_time_wait_1" }
+      ]
+    },
+    {
+      "id": "act2_time_wait_1",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 50,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_1" }
+      ]
+    },
+    {
+      "id": "act2_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "مرحبًا ستيفن... هذه المنطقة غريبة.",
+      "choices": [
+        { "text": "next", "next": "act2_2" }
+      ]
+    },
+    {
+      "id": "act2_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لا أتذكر أن والدي أخذنا إلى هنا من قبل.",
+      "choices": [
+        { "text": "next", "next": "act2_3" }
+      ]
+    },
+    {
+      "id": "act2_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "هل تتذكر أين كان المنزل بالضبط؟ أو أي شيء عن هذه المنطقة؟",
+      "choices": [
+        { "text": "next", "next": "act2_silence_1" }
+      ]
+    },
+
+    {
+      "id": "act2_silence_1",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "تمر 30 دقيقة دون أي رد...",
+      "waitTimeMinutes": 30,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_silence_2" }
+      ]
+    },
+    {
+      "id": "act2_silence_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "جاكوب؟ لماذا لا ترد... هل كل شيء على ما يرام؟",
+      "choices": [
+        { "text": "next", "next": "notify_robert" }
+      ]
+    },
+
+    {
+      "id": "notify_robert",
+      "conversation": "jacob",
+      "event": {
+        "type": "notify",
+        "targetConversation": "robert",
+        "text": "سيدي، أنا أراقب جاكوب. ماذا تريدنا أن نفعل الآن؟"
+      },
+      "choices": [
+        { "text": "next", "next": "robert_1" }
+      ]
+    },
+
+    {
+      "id": "robert_1",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "سيدي، أنا أراقب جاكوب. ماذا تريدنا أن نفعل الآن؟",
+      "choices": [
+        { "text": "next", "next": "robert_2" }
+      ]
+    },
+
+    {
+      "id": "robert_2",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "هل تريدني أن أقترب؟",
+      "choices": [
+        { "text": "ابقَ بعيدًا. فقط راقبه.", "next": "robert_choice1" },
+        { "text": "اقترب أكثر. أريد مراقبته عن قرب.", "next": "robert_choice2" },
+        { "text": "إذا حاول الهروب، أوقفه.", "next": "robert_choice3" }
+      ]
+    },
+    {
+      "id": "robert_choice1",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "مفهوم. سأبقى بين الأشجار.",
+      "choices": [ { "text": "next", "next": "act2_resume" }]
+    },
+    {
+      "id": "robert_choice2",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "سأقترب. سأرسل صورًا.",
+      "choices": [ { "text": "next", "next": "act2_resume" }]
+    },
+    {
+      "id": "robert_choice3",
+      "conversation": "robert",
+      "text": "تم، سيدي!",
+      "event": {
+        "type": "notify",
+        "targetConversation": "jacob",
+        "text": "جاكوب: أعتقد أنني وجدت المنزل."
+      },
+      "choices": [ { "text": "next", "next": "act2_resume" }]
+    },
+    {
+      "id": "act2_resume",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "أعتقد أنني وجدت المنزل.",
+      "choices": [
+        { "text": "next", "next": "act2_resume_1" }
+      ]
+    },
+    {
+      "id": "act2_resume_1",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "هل أنت بالداخل؟",
+      "choices": [
+        { "text": "next", "next": "act2_resume_2" }
+      ]
+    },
+    {
+      "id": "act2_resume_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ليس بعد. الباب يبدو قديمًا.",
+      "choices": [
+        { "text": "next", "next": "act2_resume_3" }
+      ]
+    },
+    {
+      "id": "act2_resume_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "ravenhill_sign",
+      "choices": [
+        { "text": "next", "next": "act2_resume_4" }
+      ]
+    },
+    {
+      "id": "act2_resume_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "تلك اللوحة...",
+      "choices": [
+        { "text": "next", "next": "act2_resume_5" }
+      ]
+    },
+    {
+      "id": "act2_resume_5",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "حسنًا. ادخل ببطء.",
+      "choices": [
+        { "text": "next", "next": "act2_resume_6" }
+      ]
+    },
+    {
+      "id": "act2_resume_6",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "أنا عند الباب الأمامي! هل يجب أن أفتحه؟",
+      "choices": [
+        { "text": "next", "next": "act2_choices1" }
+      ]
+    },
+    {
+      "id": "act2_choices1",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "انتظر، هناك عدة طرق يمكن أن تسير بها الأمور.",
+      "choices": [
+        { "text": "جرّب الباب بلطف. لا تجبره.", "next": "act2_entry_gentle_1" },
+        { "text": "ابحث عن مدخل جانبي. نوافذ أو أبواب القبو.", "next": "act2_entry_side_1" },
+        { "text": "اكسره وافتحه بالقوة.", "next": "act2_entry_force_1" }
+      ]
+    },
+    {
+      "id": "act2_entry_gentle_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "حسنًا! سأجرب المقبض ببطء.",
+      "waitTimeSeconds": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_entry_gentle_2" }
+      ]
+    },
+    {
+      "id": "act2_entry_gentle_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "إنه غير مقفل.",
+      "waitTimeSeconds": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_entry_gentle_3" }
+      ]
+    },
+    {
+      "id": "act2_entry_gentle_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "أعتقد أن شخصًا ما دخل إلى هنا مؤخرًا!",
+      "choices": [
+        { "text": "next", "next": "act2_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_entry_side_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "سأتحقق من المكان... ربما يوجد مدخل آخر.",
+      "waitTimeSeconds": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_entry_side_2" }
+      ]
+    },
+    {
+      "id": "act2_entry_side_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هناك باب خلفي عليه خدوش.",
+      "waitTimeSeconds": 50,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_entry_side_3" }
+      ]
+    },
+    {
+      "id": "act2_entry_side_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هذا المكان ليس مهجورًا كما كنت أعتقد.",
+      "choices": [
+        { "text": "next", "next": "act2_entry_side_4" }
+      ]
+    },
+    {
+      "id": "act2_entry_side_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هناك طعام في الثلاجة لم يفسد بعد.",
+      "waitTimeSeconds": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_entry_force_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "حسنًا... سأفتحها بالقوة.",
+      "waitTimeSeconds": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_entry_force_2" }
+      ]
+    },
+    {
+      "id": "act2_entry_force_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "دفعتها بقوة!",
+      "waitTimeSeconds": 3,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_entry_force_3" }
+      ]
+    },
+    {
+      "id": "act2_entry_force_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "تبًا...",
+      "waitTimeSeconds": 3,
+      "choices": [
+        { "text": "next", "next": "act2_entry_force_4" }
+      ]
+    },
+    {
+      "id": "act2_entry_force_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "جرحت يدي بشيء حاد.",
+      "choices": [
+        { "text": "next", "next": "act2_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_merge_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "أنا في الداخل. الرائحة هنا... غبار و... معدن.",
+      "choices": [
+        { "text": "next", "next": "act2_merge_2" }
+      ]
+    },
+    {
+      "id": "act2_merge_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "ابحث عن مكتبه. طاولات. أدراج. أي شيء عليه علامات.",
+      "choices": [
+        { "text": "next", "next": "act2_merge_3" }
+      ]
+    },
+    {
+      "id": "act2_merge_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هناك مكتب. ودرج مقفل.",
+      "choices": [
+        { "text": "next", "next": "act2_choices2" }
+      ]
+    },
+    {
+      "id": "act2_choices2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "انتظر. هناك عدة طرق يمكن أن تسير بها الأمور.",
+      "choices": [
+        { "text": "لا تكسره. ابحث عن مفتاح.", "next": "act2_drawer_key_1" },
+        { "text": "اتركه. ركّز على الأوراق المفتوحة أولًا.", "next": "act2_drawer_notes_1" },
+        { "text": "اكسره وافتحه. ليس لدينا وقت.", "next": "act2_drawer_break_1" }
+      ]
+    },
+    {
+      "id": "act2_drawer_key_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "وجدت مفتاحًا تحت لوح أرضية مفكوك.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_key_2" }
+      ]
+    },
+    {
+      "id": "act2_drawer_key_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هذا سهل أكثر من اللازم.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_drawer_notes_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "حسنًا. سأفحص الأوراق المفتوحة أولًا.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_notes_2" }
+      ]
+    },
+    {
+      "id": "act2_drawer_notes_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هناك خرائط! لكن أشعر أن شيئًا ما ناقص.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_drawer_break_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "فتحتُه بالقوة!",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_break_2" }
+      ]
+    },
+    {
+      "id": "act2_drawer_break_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هناك دم على الخشب من الداخل.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_break_3" }
+      ]
+    },
+    {
+      "id": "act2_drawer_break_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هذا ليس دمًا قديمًا.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "وجدت بعض الأوراق والخرائط ومذكرة.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_2" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هذا ليس عملًا صحفيًا. هذه إحداثيات.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_3" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "اقرأ لي آخر مدخل.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_4" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "“الموقع C — تم محوه من السجلات. إذا تمت ملاحقتي، عد إلى علامة الملح.”",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_5" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_5",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "علامة الملح؟",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_6" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_6",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هناك رمز مرسوم. مثل مثلث يتوسطه خط.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_7" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_7",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "أرني!",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_8" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_8",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "journal_page_symbol",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_9" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_9",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "هذه علامة مسار.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_10" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_10",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "جاكوب، كان والدك يتعقب شيئًا مخفيًا.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_11" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_11",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لماذا لم يُكمله؟",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_12" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_12",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ملاحظاته توقفت فجأة. وكأنه تم إيقافه.",
+      "choices": [
+        { "text": "next", "next": "act2_choices3" }
+      ]
+    },
+    {
+      "id": "act2_choices3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "انتظر. هناك عدة طرق يمكن أن تسير بها الأمور.",
+      "choices": [
+        { "text": "لا يهم السبب. ركّز على ما تركه وراءه.", "next": "act2_father_frame_1" },
+        { "text": "لقد توقف عن قصد. بعض المعرفة تقتل أصحابها.", "next": "act2_father_frame_2" },
+        { "text": "قد يكون قد تعرض للخيانة من شخص ما.", "next": "act2_father_frame_3" }
+      ]
+    },
+    {
+      "id": "act2_father_frame_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هذا لا يطمئن.",
+      "choices": [
+        { "text": "next", "next": "act2_father_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_father_frame_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "قُتل؟ ستيفن، في ماذا كان والدي متورطًا بالضبط؟",
+      "choices": [
+        { "text": "next", "next": "act2_father_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_father_frame_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "خيانة؟",
+      "choices": [
+        { "text": "next", "next": "act2_father_frame_4" }
+      ]
+    },
+    {
+      "id": "act2_father_frame_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "من قِبل من؟",
+      "choices": [
+        { "text": "next", "next": "act2_father_frame_5" }
+      ]
+    },
+    {
+      "id": "act2_father_frame_5",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "هذا ما نحاول اكتشافه.",
+      "choices": [
+        { "text": "next", "next": "act2_father_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_father_merge_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "إذًا ماذا أفعل؟",
+      "choices": [
+        { "text": "next", "next": "act2_father_merge_2" }
+      ]
+    },
+    {
+      "id": "act2_father_merge_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "اتبع الأثر.",
+      "choices": [
+        { "text": "next", "next": "act2_father_merge_3" }
+      ]
+    },
+    {
+      "id": "act2_father_merge_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "ولا تبقَ في ذلك المنزل لفترة طويلة.",
+      "choices": [
+        { "text": "next", "next": "act2_father_merge_4" }
+      ]
+    },
+    {
+      "id": "act2_father_merge_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "حسنًا!",
+      "choices": [
+        { "text": "next", "next": "act2_wait_1" }
+      ]
+    },
+    {
+      "id": "act2_wait_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "بعد ساعة...",
+      "waitTimeMinutes": 60,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_notify_robert_1" }
+      ]
+    },
+    {
+      "id": "act2_notify_robert_1",
+      "conversation": "jacob",
+      "event": {
+        "type": "notify",
+        "targetConversation": "robert",
+        "text": "روبرت: إنه يغادر الموقع."
+      },
+      "choices": [
+        { "text": "next", "next": "robert_3" }
+      ]
+    },
+    {
+      "id": "robert_3",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "إنه يغادر الموقع.",
+      "choices": [
+        { "text": "next", "next": "robert_4" }
+      ]
+    },
+    {
+      "id": "robert_4",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "تبدو مختلفًا اليوم يا سيدي.",
+      "choices": [
+        { "text": "next", "next": "robert_5" }
+      ]
+    },
+    {
+      "id": "robert_5",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "مختلف كيف؟",
+      "choices": [
+        { "text": "next", "next": "robert_6" }
+      ]
+    },
+    {
+      "id": "robert_6",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "تبدو أقل يقينًا.",
+      "choices": [
+        { "text": "next", "next": "robert_choices4" }
+      ]
+    },
+    {
+      "id": "robert_choices4",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "choices": [
+        { "text": "فقط راقبه.", "next": "robert_loyalty_1" },
+        { "text": "إنه يذكرني بشخص ما.", "next": "robert_loyalty_2" },
+        { "text": "إذا وجد القبو قبل أن نكون مستعدين، تدخل.", "next": "robert_loyalty_3" }
+      ]
+    },
+    {
+      "id": "robert_loyalty_1",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "مفهوم.",
+      "choices": [
+        { "text": "next", "next": "act2_wait_2" }
+      ]
+    },
+    {
+      "id": "robert_loyalty_2",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "أنت بدأت تتعلق به. هذا خطير.",
+      "choices": [
+        { "text": "next", "next": "robert_loyalty_4" }
+      ]
+    },
+    {
+      "id": "robert_loyalty_4",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "ركّز فقط على ما أقوله لك.",
+      "choices": [
+        { "text": "next", "next": "robert_loyalty_5" }
+      ]
+    },
+    {
+      "id": "robert_loyalty_5",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "نعم، سيدي!",
+      "choices": [
+        { "text": "next", "next": "act2_wait_2" }
+      ]
+    },
+    {
+      "id": "robert_loyalty_3",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "تم، سيدي!",
+      "choices": [
+        { "text": "next", "next": "act2_wait_2" }
+      ]
+    },
+    {
+      "id": "act2_wait_2",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "بعد ساعتين...",
+      "waitTimeMinutes": 120,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_resume_13" }
+      ]
+    },
+    {
+      "id": "act2_resume_13",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ستيفن! أنا أغادر.",
+      "choices": [
+        { "text": "next", "next": "act2_resume_14" }
+      ]
+    },
+    {
+      "id": "act2_resume_14",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لديّ المذكرة وصورة الرمز.",
+      "waitTimeMinutes": 20,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_resume_15" }
+      ]
+    },
+    {
+      "id": "act2_resume_15",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "جيد. أين أنت الآن؟",
+      "choices": [
+        { "text": "next", "next": "act2_resume_16" }
+      ]
+    },
+    {
+      "id": "act2_resume_16",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "قريب من الطريق. سيارتي أمامي.",
+      "choices": [
+        { "text": "next", "next": "act2_resume_17" }
+      ]
+    },
+    {
+      "id": "act2_resume_17",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ستيفن",
+      "choices": [
+        { "text": "next", "next": "act2_resume_18" }
+      ]
+    },
+    {
+      "id": "act2_resume_18",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "أعتقد أن هناك من يراقبني.",
+      "choices": [
+        { "text": "next", "next": "act2_resume_19" }
+      ]
+    },
+    {
+      "id": "act2_resume_19",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "لا تذعر، ابقَ هادئًا! كيف يبدو شكلهم؟",
+      "choices": [
+        { "text": "next", "next": "act2_resume_20" }
+      ]
+    },
+    {
+      "id": "act2_resume_20",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "إنهما رجلان يرتديان سترات بقبعات. إنهما يلاحقاني!",
+      "choices": [
+        { "text": "next", "next": "act2_choices4" }
+      ]
+    },
+    {
+      "id": "act2_choices4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "انتظر. هناك عدة طرق يمكن أن تسير بها الأمور.",
+      "choices": [
+        { "text": "ارجع إلى داخل المنزل. وأغلق الباب.", "next": "act2_survival_1" },
+        { "text": "اركض إلى سيارتك. لا تتردد.", "next": "act2_survival_2" },
+        { "text": "أمسك أي شيء بجانبك واضربهم.", "next": "act2_survival_3" }
+      ]
+    },
+    {
+      "id": "act2_survival_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "أنا عدت إلى الداخل. أغلقت الباب.",
+      "choices": [
+        { "text": "next", "next": "act2_survival_1_2" }
+      ]
+    },
+    {
+      "id": "act2_survival_1_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "إنهم يحاولون فتح المقبض.",
+      "choices": [
+        { "text": "next", "next": "act2_survival_1_3" }
+      ]
+    },
+    {
+      "id": "act2_survival_1_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "ابقَ صامتًا. ابحث عن مخرج آخر.",
+      "choices": [
+        { "text": "next", "next": "act2_survival_1_4" }
+      ]
+    },
+    {
+      "id": "act2_survival_1_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هناك نافذة قرب غرفة المكتب. سأحاول النزول منها.",
+      "waitTimeMinutes": 20,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_escape_1" }
+      ]
+    },
+    {
+      "id": "act2_survival_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "سأركض.",
+      "waitTimeMinutes": 20,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_survival_2_2" }
+      ]
+    },
+    {
+      "id": "act2_survival_2_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ستيفن، إنهم يلاحقونني!",
+      "choices": [
+        { "text": "next", "next": "act2_survival_2_3" }
+      ]
+    },
+    {
+      "id": "act2_survival_2_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "ادخل السيارة. أغلق الأبواب وانطلق.",
+      "choices": [
+        { "text": "next", "next": "act2_survival_2_4" }
+      ]
+    },
+    {
+      "id": "act2_survival_2_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "waitTimeMinutes": 20,
+      "skippable": true,
+      "text": "جاكوب، هل أنت بخير؟",
+      "choices": [
+        { "text": "next", "next": "act2_survival_2_5" }
+      ]
+    },
+    {
+      "id": "act2_survival_2_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "نعم، لقد ابتعدت بالسيارة.",
+      "choices": [
+        { "text": "next", "next": "act2_escape_1" }
+      ]
+    },
+    {
+      "id": "act2_survival_3",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 20,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_notify_robert_end" }
+      ]
+    },
+    {
+      "id": "act2_notify_robert_end",
+      "conversation": "jacob",
+      "event": {
+        "type": "notify",
+        "targetConversation": "robert",
+        "text": "روبرت: سيدي؟"
+      },
+      "choices": [
+        { "text": "next", "next": "robert_end_1" }
+      ]
+    },
+    {
+      "id": "robert_end_1",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "سيدي",
+      "choices": [
+        { "text": "next", "next": "robert_end_2" }
+      ]
+    },
+    {
+      "id": "robert_end_2",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "أين الفتى؟",
+      "choices": [
+        { "text": "next", "next": "robert_end_3" }
+      ]
+    },
+    {
+      "id": "robert_end_3",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "سيدي... أخشى أن أخبرك بهذا",
+      "choices": [
+        { "text": "next", "next": "robert_end_4" }
+      ]
+    },
+    {
+      "id": "robert_end_4",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "لقد فقدناه.",
+      "choices": [
+        { "text": "next", "next": "game_end_1" }
+      ]
+    },
+    {
+      "id": "game_end_1",
+      "conversation": "system",
+      "speaker": "SYSTEM",
+      "text": "",
+      "choices": []
+    },
+    {
+      "id": "act2_escape_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لقد نجوت.",
+      "waitTimeMinutes": 20,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_escape_2" }
+      ]
+    },
+    {
+      "id": "act2_escape_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "من هؤلاء الأشخاص؟",
+      "choices": [
+        { "text": "next", "next": "act2_escape_3" }
+      ]
+    },
+    {
+      "id": "act2_escape_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "أشخاص لا يريدون إعادة فتح مسار والدك.",
+      "choices": [
+        { "text": "next", "next": "act2_escape_4" }
+      ]
+    },
+    {
+      "id": "act2_escape_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "والآن هم يعلمون بوجودك.",
+      "choices": [
+        { "text": "next", "next": "act2_escape_5" }
+      ]
+    },
+    {
+      "id": "act2_escape_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ستيفن، لماذا أشعر أنك كنت تتوقع حدوث هذا؟",
+      "choices": [
+        { "text": "next", "next": "act2_escape_6" }
+      ]
+    },
+    {
+      "id": "act2_escape_6",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "لم أكن.",
+      "choices": [
+        { "text": "next", "next": "act2_escape_7" }
+      ]
+    },
+    {
+      "id": "act2_escape_7",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "لكن لا يمكننا التوقف الآن.",
+      "choices": [
+        { "text": "next", "next": "act2_notify_robert_2" }
+      ]
+    },
+    {
+      "id": "act2_notify_robert_2",
+      "conversation": "jacob",
+      "event": {
+        "type": "notify",
+        "targetConversation": "robert",
+        "text": "روبرت: سيدي، هؤلاء الأشخاص لم يكونوا عشوائيين."
+      },
+      "choices": [
+        { "text": "next", "next": "robert_7" }
+      ]
+    },
+    {
+      "id": "robert_7",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "سيدي، هؤلاء الأشخاص لم يكونوا عشوائيين.",
+      "choices": [
+        { "text": "next", "next": "robert_8" }
+      ]
+    },
+    {
+      "id": "robert_8",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "هناك شخص آخر يطارد أيضًا.",
+      "choices": [
+        { "text": "next", "next": "robert_choices5" }
+      ]
+    },
+    {
+      "id": "robert_choices5",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "انتظر. هناك عدة طرق يمكن أن تسير بها الأمور.",
+      "choices": [
+        { "text": "اتبعهم من مسافة. ابقَ غير مرئي.", "next": "robert_track_1" },
+        { "text": "اقترب أكثر. أريد صورًا.", "next": "robert_track_2" },
+        { "text": "إذا ظهروا مجددًا، تخلص منهم.", "next": "robert_track_3" }
+      ]
+    },
+    {
+      "id": "robert_track_1",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "مفهوم. سأبقى في الظلال.",
+      "choices": [
+        { "text": "next", "next": "robert_merge_1" }
+      ]
+    },
+    {
+      "id": "robert_track_2",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "أقترب الآن.",
+      "choices": [
+        { "text": "next", "next": "robert_track_2_2" }
+      ]
+    },
+    {
+      "id": "robert_track_3",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "لكن سيدي، هذا سيُصعّد الوضع.",
+      "choices": [
+        { "text": "next", "next": "robert_track_3_2" }
+      ]
+    },
+    {
+      "id": "robert_track_3_2",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "افعل ذلك إذا لزم الأمر.",
+      "choices": [
+        { "text": "next", "next": "robert_track_3_3" }
+      ]
+    },
+    {
+      "id": "robert_track_3_3",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "حسنًا، سيدي.",
+      "choices": [
+        { "text": "next", "next": "robert_merge_1" }
+      ]
+    },
+    {
+      "id": "robert_merge_1",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "إنه يقود نحو طريق المحجر.",
+      "choices": [
+        { "text": "next", "next": "robert_merge_2" }
+      ]
+    },
+    {
+      "id": "robert_merge_2",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "يبدو عليه الاضطراب.",
+      "choices": [
+        { "text": "next", "next": "robert_merge_3" }
+      ]
+    },
+    {
+      "id": "robert_merge_3",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "راقبهم عن كثب.",
+      "choices": [
+        { "text": "next", "next": "robert_merge_4" }
+      ]
+    },
+    {
+      "id": "robert_merge_4",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "دائمًا.",
+      "waitTimeMinutes": 60,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_resume_21" }
+      ]
+    },
+    {
+      "id": "act2_resume_21",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "وجدت الموقع من خلال المذكرة.",
+      "choices": [
+        { "text": "next", "next": "act2_resume_22" }
+      ]
+    },
+    {
+      "id": "act2_resume_22",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "ابحث عن رمز علامة الملح.",
+      "choices": [
+        { "text": "next", "next": "act2_resume_23" }
+      ]
+    },
+    {
+      "id": "act2_resume_23",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_resume_24" }
+      ]
+    },
+    {
+      "id": "act2_resume_24",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "أنا في الموقع.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act2_resume_25"
+        }
+      ]
+    },
+    {
+      "id": "act2_resume_25",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هناك جسر خشبي فوق منحدر. يبدو غير مستقر.",
+      "choices": [
+        { "text": "next", "next": "act2_choices5" }
+      ]
+    },
+    {
+      "id": "act2_choices5",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "انتظر. هناك عدة طرق يمكن أن تسير بها الأمور.",
+      "choices": [
+        { "text": "اعبر ببطء. اختبر كل لوح.", "next": "act2_bridge_1" },
+        { "text": "لا تعبر. ابحث عن طريق آخر.", "next": "act2_bridge_2" },
+        { "text": "اركض عبره—الاندفاع أفضل من التردد.", "next": "act2_bridge_3" }
+      ]
+    },
+    {
+      "id": "act2_bridge_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "حسنًا. سأعبر ببطء.",
+      "choices": [
+        { "text": "next", "next": "act2_bridge_1_wait" }
+      ]
+    },
+    {
+      "id": "act2_bridge_1_wait",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_bridge_1_2" }
+      ]
+    },
+    {
+      "id": "act2_bridge_1_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "اختبرت كل لوح وتمكنت من العبور.",
+      "choices": [
+        { "text": "next", "next": "act2_bridge_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_bridge_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "سأبحث عن طريق آخر.",
+      "choices": [
+        { "text": "next", "next": "act2_bridge_2_wait" }
+      ]
+    },
+    {
+      "id": "act2_bridge_2_wait",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_bridge_2_2" }
+      ]
+    },
+    {
+      "id": "act2_bridge_2_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "وجدت طريقًا آخر. لقد عبرت.",
+      "choices": [
+        { "text": "next", "next": "act2_bridge_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_bridge_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "سأركض عبره الآن.",
+      "choices": [
+        { "text": "next", "next": "act2_bridge_3_steven" }
+      ]
+    },
+    {
+      "id": "act2_bridge_3_steven",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "انتظر! لا تتسرع. انتبه لخطواتك.",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_bridge_3_2" }
+      ]
+    },
+    {
+      "id": "act2_bridge_3_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "انكسر أحد الألواح تحتي، لكنني تمكنت من العبور.",
+      "choices": [
+        { "text": "next", "next": "act2_bridge_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_bridge_merge_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "عبرت. هناك نفق في الأمام.",
+      "choices": [
+        { "text": "next", "next": "act2_bridge_merge_2" }
+      ]
+    },
+    {
+      "id": "act2_bridge_merge_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "إنه مغمور بالماء.",
+      "choices": [
+        { "text": "next", "next": "act2_bridge_merge_3" }
+      ]
+    },
+    {
+      "id": "act2_bridge_merge_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "هل يمكنك أن تريني؟",
+      "choices": [
+        { "text": "next", "next": "act2_tunnel_1" }
+      ]
+    },
+    {
+      "id": "act2_tunnel_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "flooded_tunnel",
+      "choices": [
+        { "text": "next", "next": "act2_choices6" }
+      ]
+    },
+    {
+      "id": "act2_choices6",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "انتظر. هناك عدة طرق يمكن أن تسير بها الأمور.",
+      "choices": [
+        { "text": "لا تدخل. ابحث عن فتحة جانبية أو سلم.", "next": "act2_tunnel_2" },
+        { "text": "ادخل لكن أبقِ يدك على الجدار—عدّ خطواتك.", "next": "act2_tunnel_3" },
+        { "text": "اغطس بسرعة وتقدم للأمام.", "next": "act2_tunnel_4" }
+      ]
+    },
+    {
+      "id": "act2_tunnel_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "سأبحث عن طريق آخر.",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_tunnel_2_2" }
+      ]
+    },
+    {
+      "id": "act2_tunnel_2_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "text": "وجدت طريقًا جانبيًا. سأمر من خلاله.",
+      "choices": [
+        { "text": "next", "next": "act2_tunnel_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_tunnel_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "سأدخل.",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_tunnel_3_2" }
+      ]
+    },
+    {
+      "id": "act2_tunnel_3_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "المكان ضيق هنا.",
+      "choices": [
+        { "text": "next", "next": "act2_tunnel_3_3" }
+      ]
+    },
+    {
+      "id": "act2_tunnel_3_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "كن حذرًا.",
+      "choices": [
+        { "text": "next", "next": "act2_tunnel_3_4" }
+      ]
+    },
+    {
+      "id": "act2_tunnel_3_4",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeSeconds": 5,
+      "choices": [
+        { "text": "next", "next": "game_end_1" }
+      ]
+    },
+    {
+      "id": "act2_tunnel_merge_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هناك لوحة حجرية محفور عليها الرمز.",
+      "choices": [
+        { "text": "next", "next": "act2_tunnel_merge_2" }
+      ]
+    },
+    {
+      "id": "act2_tunnel_merge_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "هذا تأكيد والدك. أنت في المكان الصحيح.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_1" }
+      ]
+    },
+    {
+      "id": "act2_recorder_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هناك بوصلة قديمة مكسورة.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_2" }
+      ]
+    },
+    {
+      "id": "act2_recorder_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "وجهاز تسجيل صوتي صغير.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_3" }
+      ]
+    },
+    {
+      "id": "act2_recorder_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "هل يبدو حديثًا؟",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_4" }
+      ]
+    },
+    {
+      "id": "act2_recorder_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لا. لكنه محفوظ ومغلق بإحكام.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_5" }
+      ]
+    },
+    {
+      "id": "act2_recorder_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "سأستمع إليه الآن.",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_choices7" }
+      ]
+    },
+    {
+      "id": "act2_choices7",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "",
+      "choices": [
+        { "text": "هل يمكنك تشغيله لي؟", "next": "act2_recorder_play_1" },
+        { "text": "لا تشغله. التقط صورًا أولًا.", "next": "act2_recorder_photo_1" },
+        { "text": "اتركه. قد يكون فخًا.", "next": "act2_recorder_7" }
+      ]
+    },
+    {
+      "id": "act2_recorder_play_1",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_recorder_play_2" }
+      ]
+    },
+    {
+      "id": "act2_recorder_play_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لا أستطيع تشغيله هنا.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_play_3" }
+      ]
+    },
+    {
+      "id": "act2_recorder_play_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "إنه طويل جدًا.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_recorder_photo_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "دعني ألتقط صورًا.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_6" }
+      ]
+    },
+    {
+      "id": "act2_recorder_6",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "tape_record_image",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_recorder_7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "حسنًا!",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_recorder_merge_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هناك علامة أخرى—تشير إلى الشرق.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_merge_2" }
+      ]
+    },
+    {
+      "id": "act2_recorder_merge_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "اتبعها.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_merge_3" }
+      ]
+    },
+    {
+      "id": "act2_recorder_merge_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "ويا جاكوب، إذا رأيت أي شخص، غادر فورًا.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_merge_4" }
+      ]
+    },
+    {
+      "id": "act2_recorder_merge_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "text": "حسنًا!",
+      "choices": [
+        { "text": "next", "next": "act5_next" }
+      ]
+    },
+    {
+      "id": "act5_next",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "وصلت إلى غرفة حجرية.",
+      "choices": [
+        { "text": "next", "next": "act5_1" }
+      ]
+    },
+    {
+      "id": "act5_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "الأرضية تبدو غريبة.",
+      "choices": [
+        { "text": "next", "next": "act5_2" }
+      ]
+    },
+    {
+      "id": "act5_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "أرني.",
+      "choices": [
+        { "text": "next", "next": "act5_3" }
+      ]
+    },
+    {
+      "id": "act5_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "sand_floor",
+      "choices": [
+        { "text": "next", "next": "act5_4" }
+      ]
+    },
+    {
+      "id": "act5_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "هذا فخ. لا تخطُ على أي شيء بشكل عشوائي.",
+      "choices": [
+        { "text": "next", "next": "act5_choice1" }
+      ]
+    },
+    {
+      "id": "act5_choice1",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "",
+      "choices": [
+        { "text": "تحرّك حول البلاطات الداكنة.", "next": "act5_cross_1" },
+        { "text": "استخدم حبلًا. ثبّته وانزلق عبره.", "next": "act5_cross_2" },
+        { "text": "امشِ فوق البلاطات الداكنة.", "next": "act5_cross_3" }
+      ]
+    },
+    {
+      "id": "act5_cross_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "waitTimeMinutes": 20,
+      "skippable": true,
+      "text": "سأتحرك بحذر فوق البلاطات الداكنة.",
+      "choices": [
+        { "text": "next", "next": "act5_merge1" }
+      ]
+    },
+    {
+      "id": "act5_cross_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "waitTimeMinutes": 20,
+      "skippable": true,
+      "text": "لدي حبل! سأثبّته وأنزلق عبره.",
+      "choices": [
+        { "text": "next", "next": "act5_merge1" }
+      ]
+    },
+    {
+      "id": "act5_cross_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "حسنًا! سأدخل.",
+      "choices": [
+        { "text": "next", "next": "act5_cross_3_fall" }
+      ]
+    },
+    {
+      "id": "act5_cross_3_fall",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "جاكوب، لا! انتظر!",
+      "waitTimeSeconds": 3,
+      "choices": [
+        { "text": "next", "next": "act5_cross_3_fall_2" }
+      ]
+    },
+    {
+      "id": "act5_cross_3_fall_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "جاكوب!",
+      "choices": [
+        { "text": "next", "next": "act5_cross_3_fall_3" }
+      ]
+    },
+    {
+      "id": "act5_cross_3_fall_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "هل أنت هناك؟",
+      "choices": [
+        { "text": "next", "next": "game_end_1" }
+      ]
+    },
+    {
+      "id": "game_end_1",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "choices": []
+    },
+    {
+      "id": "act5_merge1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لقد عبرت.",
+      "choices": [
+        { "text": "next", "next": "act5_5" }
+      ]
+    },
+    {
+      "id": "act5_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "وجدت بوصلة على الأرض. عليها الأحرف الأولى لاسم والدي.",
+      "choices": [
+        { "text": "next", "next": "act5_6" }
+      ]
+    },
+    {
+      "id": "act5_6",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "جيد. ستحتاجها.",
+      "choices": [
+        { "text": "next", "next": "act5_wait1" }
+      ]
+    },
+    {
+      "id": "act5_wait1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "",
+      "waitTimeMinutes": 3,
+      "skippable": true,
+      "choices": [
+        { "text": "تخطي الوقت", "next": "act5_7" }
+      ]
+    },
+    {
+      "id": "act5_7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "وجدت أيضًا لوحة معدنية عليها رموز مخدوشة. تبدو كأنها شيفرة.",
+      "choices": [
+        { "text": "next", "next": "act5_8" }
+      ]
+    },
+    {
+      "id": "act5_8",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "التقط صورًا مقرّبة.",
+      "choices": [
+        { "text": "next", "next": "act5_9" }
+      ]
+    },
+    {
+      "id": "act5_9",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "cipher_plate",
+      "choices": [
+        { "text": "next", "next": "act5_10" }
+      ]
+    },
+    {
+      "id": "act5_10",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "لا تحاول حلها هنا. واصل التحرك.",
+      "choices": [
+        { "text": "next", "next": "act5_11" }
+      ]
+    },
+    {
+      "id": "act5_11",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لماذا تستعجلني يا ستيفن؟",
+      "choices": [
+        { "text": "next", "next": "act5_choice2" }
+      ]
+    },
+    {
+      "id": "act5_choice2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "",
+      "choices": [
+        { "text": "لأنني قلق عليك.", "next": "act5_merge2" },
+        { "text": "لأن الوقت ينفد.", "next": "act5_merge2" },
+        { "text": "لأنك لا تفهم ما هذا.", "next": "act5_merge2" }
+      ]
+    },
+    {
+      "id": "act5_merge2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هناك اتجاه جديد. البوصلة تشير إلى طريق خدمة قديم.",
+      "choices": [
+        { "text": "next", "next": "act6_start" }
+      ]
+    },
+    {
+      "id": "act6_start",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "أنا في منشأة مهجورة.",
+      "choices": [
+        { "text": "next", "next": "act6_1" }
+      ]
+    },
+    {
+      "id": "act6_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هناك لافتات صدئة وكاميرات مكسورة.",
+      "choices": [
+        { "text": "next", "next": "act6_2" }
+      ]
+    },
+    {
+      "id": "act6_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "كاميرات؟",
+      "choices": [
+        { "text": "next", "next": "act6_3" }
+      ]
+    },
+    {
+      "id": "act6_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "نعم، مثل كاميرات المراقبة.",
+      "choices": [
+        { "text": "next", "next": "act6_4" }
+      ]
+    },
+    {
+      "id": "act6_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "لا تلمس أي شيء. حل الشيفرة أولًا.",
+      "choices": [
+        { "text": "next", "next": "act6_5" }
+      ]
+    },
+    {
+      "id": "act6_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "أعتقد أنني أستطيع حل هذا. علّمني والدي شيفرات بسيطة عندما كنت صغيرًا.",
+      "choices": [
+        { "text": "next", "next": "act6_choice1" }
+      ]
+    },
+    {
+      "id": "act6_choice1",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "قم بفكها بالكامل قبل التحرك.", "next": "act6_cipher_1" },
+        { "text": "ابحث فقط عن تلميحات الموقع.", "next": "act6_cipher_2" },
+        { "text": "إذا كانت ستأخذ وقتًا، تجاهلها واتبع البوصلة.", "next": "act6_cipher_3" }
+      ]
+    },
+    {
+      "id": "act6_cipher_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "قمت بفك سطر.",
+      "choices": [
+        { "text": "next", "next": "act6_cipher_1_2" }
+      ]
+    },
+    {
+      "id": "act6_cipher_1_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "“الظل الذي يتبعني يرتدي الثقة كقناع.”",
+      "choices": [
+        { "text": "next", "next": "act6_merge1" }
+      ]
+    },
+    {
+      "id": "act6_cipher_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "يذكر “القبو الشرقي”.",
+      "choices": [
+        { "text": "next", "next": "act6_merge1" }
+      ]
+    },
+    {
+      "id": "act6_cipher_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "حسنًا.",
+      "choices": [
+        { "text": "next", "next": "act6_merge1" }
+      ]
+    },
+    {
+      "id": "act6_merge1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ستيفن، لم تعد تتصرف كمحامٍ.",
+      "choices": [
+        { "text": "next", "next": "act6_6" }
+      ]
+    },
+    {
+      "id": "act6_6",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "الحزن يغيّر الناس.",
+      "choices": [
+        { "text": "next", "next": "act6_7" }
+      ]
+    },
+    {
+      "id": "act6_7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هذا لا يجيب على سؤالي.",
+      "choices": [
+        { "text": "next", "next": "act6_choice2" }
+      ]
+    },
+    {
+      "id": "act6_choice2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "",
+      "choices": [
+        { "text": "ركّز يا جاكوب. أنا أحاول مساعدتك على النجاة.", "next": "act6_deflect_1" },
+        { "text": "اسأل لاحقًا. تحرّك الآن.", "next": "act6_deflect_2" },
+        { "text": "حسنًا. تريد الحقيقة؟ والدتك أخفت عنك أشياء.", "next": "act6_deflect_3" }
+      ]
+    },
+    {
+      "id": "act6_deflect_1",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "ركّز يا جاكوب. أنا أحاول مساعدتك على النجاة.",
+      "choices": [
+        { "text": "next", "next": "act6_merge2" }
+      ]
+    },
+
+    {
+      "id": "act6_deflect_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "اسأل لاحقًا. تحرّك الآن.",
+      "choices": [
+        { "text": "next", "next": "act6_merge2" }
+      ]
+    },
+    {
+      "id": "act6_deflect_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "حسنًا. تريد الحقيقة؟ أنا أخفيت عنك شيئًا.",
+      "choices": [
+        { "text": "next", "next": "act6_merge2" }
+      ]
+    },
+    {
+      "id": "act6_merge2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "وجدت ظرفًا مختومًا في صندوق والدي.",
+      "choices": [
+        { "text": "next", "next": "act6_8" }
+      ]
+    },
+    {
+      "id": "act6_8",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "إنه غير موجه لأي شخص.",
+      "choices": [
+        { "text": "next", "next": "act6_9" }
+      ]
+    },
+    {
+      "id": "act6_9",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "احتفظ به. لا تفتحه الآن.",
+      "choices": [
+        { "text": "next", "next": "act6_10" }
+      ]
+    },
+    {
+      "id": "act6_10",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لماذا؟",
+      "choices": [
+        { "text": "next", "next": "act6_11" }
+      ]
+    },
+    {
+      "id": "act6_11",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "لأن بعض الرسائل تغيّر كل شيء.",
+      "choices": [
+        { "text": "next", "next": "act7_start" }
+      ]
+    },
+    {
+      "id": "act7_start",
+      "event": {
+        "type": "notify",
+        "targetConversation": "robert",
+        "text": "ستيفن: روبرت."
+      },
+      "choices": [
+        { "text": "next", "next": "act7_1" }
+      ]
+    },
+    {
+      "id": "act7_1",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "روبرت.",
+      "choices": [
+        { "text": "next", "next": "act7_2" }
+      ]
+    },
+    {
+      "id": "act7_2",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "هل هو بمفرده؟",
+      "choices": [
+        { "text": "next", "next": "act7_3" }
+      ]
+    },
+    {
+      "id": "act7_3",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "نعم، سيدي.",
+      "choices": [
+        { "text": "next", "next": "act7_4" }
+      ]
+    },
+    {
+      "id": "act7_4",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "إنه داخل المنشأة.",
+      "choices": [
+        { "text": "next", "next": "act7_5" }
+      ]
+    },
+    {
+      "id": "act7_5",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "توقف قرب خزانة قديمة.",
+      "choices": [
+        { "text": "next", "next": "act7_6" }
+      ]
+    },
+    {
+      "id": "act7_6",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "التقط شيئًا.",
+      "choices": [
+        { "text": "next", "next": "act7_7" }
+      ]
+    },
+    {
+      "id": "act7_7",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "ما هو؟",
+      "choices": [
+        { "text": "next", "next": "act7_8" }
+      ]
+    },
+    {
+      "id": "act7_8",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "يبدو كأنه مستند.",
+      "choices": [
+        { "text": "next", "next": "act7_choices1" }
+      ]
+    },
+    {
+      "id": "act7_choices1",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "انتظر. هناك عدة طرق يمكن أن تسير بها الأمور.",
+      "choices": [
+        { "text": "لا تدعه يفتح أي شيء مختوم.", "next": "act7_react_1" },
+        { "text": "إذا حاول المغادرة به… أوقفه.", "next": "act7_react_2" },
+        { "text": "ابقَ بعيدًا. أريد معرفة إلى أي مدى سيصل.", "next": "act7_react_3" }
+      ]
+    },
+    {
+      "id": "act7_react_1",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "لا تدعه يقرأ المستند.",
+      "choices": [
+        { "text": "next", "next": "act7_react_1_2" }
+      ]
+    },
+    {
+      "id": "act7_react_1_2",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "اصنع تشتيتًا إذا لزم الأمر.",
+      "choices": [
+        { "text": "next", "next": "act7_react_1_3" }
+      ]
+    },
+    {
+      "id": "act7_react_1_3",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "صوت. حركة. أي شيء.",
+      "choices": [
+        { "text": "next", "next": "act7_react_1_4" }
+      ]
+    },
+    {
+      "id": "act7_react_1_4",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "مفهوم، سيدي.",
+      "choices": [
+        { "text": "next", "next": "act7_react_1_5" }
+      ]
+    },
+    {
+      "id": "act7_react_1_5",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "سأفعّل شيئًا قرب الممر الغربي.",
+      "choices": [
+        { "text": "next", "next": "act7_silent_1" }
+      ]
+    },
+    {
+      "id": "act7_react_2",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "إذا حاول المغادرة به، أوقفه.",
+      "choices": [
+        { "text": "next", "next": "act7_react_2_2" }
+      ]
+    },
+    {
+      "id": "act7_react_2_2",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "هذا المستند لا يجب أن يغادر المبنى.",
+      "choices": [
+        { "text": "next", "next": "act7_react_2_3" }
+      ]
+    },
+    {
+      "id": "act7_react_2_3",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "تم، سيدي!",
+      "choices": [
+        { "text": "next", "next": "act7_silent_1" }
+      ]
+    },
+
+    {
+      "id": "act7_react_3",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "ابقَ بعيدًا. أحتاج أن أعرف إلى أي مدى هو مستعد للذهاب.",
+      "choices": [
+        { "text": "next", "next": "act7_react_3_2" }
+      ]
+    },
+    {
+      "id": "act7_react_3_2",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "تم، سيدي!",
+      "choices": [
+        { "text": "next", "next": "act7_silent_1" }
+      ]
+    },
+    {
+      "id": "act7_silent_1",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 120,
+      "skippable": true,
+      "choices": [
+        { "text": "تخطي الوقت", "next": "act7_silent_2" }
+      ]
+    },
+    {
+      "id": "act7_silent_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "جاكوب؟",
+      "choices": [
+        { "text": "next", "next": "act7_silent_3" }
+      ]
+    },
+    {
+      "id": "act7_silent_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "أجبني.",
+      "choices": [
+        { "text": "next", "next": "act7_silent_4" }
+      ]
+    },
+    {
+      "id": "act7_silent_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "هل أنت هناك؟",
+      "choices": [
+        { "text": "next", "next": "act7_10" }
+      ]
+    },
+    {
+      "id": "act7_10",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "لقد صمت.",
+      "choices": [
+        { "text": "next", "next": "act7_11" }
+      ]
+    },
+    {
+      "id": "act7_11",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "اعثر عليه.",
+      "choices": [
+        { "text": "next", "next": "act7_12" }
+      ]
+    },
+    {
+      "id": "act7_12",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "أنا في الطريق!",
+      "choices": [
+        { "text": "next", "next": "act7_13" }
+      ]
+    },
+    {
+      "id": "act7_13",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "waitTimeMinutes": 60,
+      "skippable": true,
+      "text": "car_image",
+      "choices": [
+        { "text": "next", "next": "act7_14" }
+      ]
+    },
+    {
+      "id": "act7_14",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "هذه سيارة جاكوب.",
+      "choices": [
+        { "text": "next", "next": "act7_15" }
+      ]
+    },
+    {
+      "id": "act7_15",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "إنه يتحرك بمفرده.",
+      "choices": [
+        { "text": "next", "next": "act7_choices2" }
+      ]
+    },
+    {
+      "id": "act7_choices2",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "إنه يتحرك بمفرده.",
+      "choices": [
+        { "text": "لا تدعه يراك.", "next": "act7_choice1_1" },
+        { "text": "فقط أبطئه.", "next": "act7_choice2_1" },
+        { "text": "إذا أصبح مشكلة…", "next": "act7_choice3_1" }
+      ]
+    },
+    {
+      "id": "act7_choice1_1",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "ابقَ عليه.",
+      "choices": [{ "text": "next", "next": "act7_choice1_2" }]
+    },
+    {
+      "id": "act7_choice1_2",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "بدون أي تواصل.",
+      "choices": [{ "text": "next", "next": "act7_choice1_3" }]
+    },
+    {
+      "id": "act7_choice1_3",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "أريده أن يكون غير مدرك لوجودك.",
+      "choices": [{ "text": "next", "next": "act7_choice1_4" }]
+    },
+    {
+      "id": "act7_choice1_4",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "مفهوم.",
+      "choices": [{ "text": "next", "next": "act7_choice1_5" }]
+    },
+    {
+      "id": "act7_choice1_5",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "مفهوم.",
+      "choices": [{ "text": "next", "next": "act7_choice1_6" }]
+    },
+    {
+      "id": "act7_choice1_6",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "سأبقى على مسافة.",
+      "choices": [{ "text": "next", "next": "act7_choice1_7" }]
+    },
+    {
+      "id": "act7_choice1_7",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "waitTimeMinutes": 60,
+      "skippable": true,
+      "text": "إنه يتحرك بحذر، وكأنه يشعر بشيء.",
+      "choices": [{ "text": "next", "next": "act7_merge_1" }]
+    },
+    {
+      "id": "act7_choice2_1",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "فقط أبطئه.",
+      "choices": [{ "text": "next", "next": "act7_choice2_2" }]
+    },
+    {
+      "id": "act7_choice2_2",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "لا شيء واضح.",
+      "choices": [{ "text": "next", "next": "act7_choice2_3" }]
+    },
+    {
+      "id": "act7_choice2_3",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "يمكنني إتلاف درابزين السلم الشرقي.",
+      "choices": [{ "text": "next", "next": "act7_choice2_4" }]
+    },
+    {
+      "id": "act7_choice2_4",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "أو تحريك الحطام في الممر.",
+      "choices": [{ "text": "next", "next": "act7_choice2_5" }]
+    },
+    {
+      "id": "act7_choice2_5",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "افعل ما تريد، فقط اجعله يبدو طبيعيًا.",
+      "choices": [{ "text": "next", "next": "act7_choice2_6" }]
+    },
+    {
+      "id": "act7_choice2_6",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "مفهوم.",
+      "choices": [{ "text": "next", "next": "act7_merge_1" }]
+    },
+    {
+      "id": "act7_choice3_1",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "إذا أصبح مشكلة…",
+      "choices": [{ "text": "next", "next": "act7_choice3_2" }]
+    },
+    {
+      "id": "act7_choice3_2",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "تخلص منه.",
+      "choices": [{ "text": "next", "next": "act7_choice3_3" }]
+    },
+    {
+      "id": "act7_choice3_3",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "هل تؤكد؟",
+      "choices": [{ "text": "next", "next": "act7_choice3_4" }]
+    },
+    {
+      "id": "act7_choice3_4",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "فقط إذا لزم الأمر.",
+      "choices": [{ "text": "next", "next": "act7_choice3_5" }]
+    },
+    {
+      "id": "act7_choice3_5",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "لا تتردد.",
+      "choices": [{ "text": "next", "next": "act7_choice3_6" }]
+    },
+    {
+      "id": "act7_choice3_6",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "مفهوم.",
+      "choices": [{ "text": "next", "next": "act7_merge_1" }]
+    },
+    {
+      "id": "act7_merge_1",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "دخل المنطقة الشرقية.",
+      "choices": [{ "text": "next", "next": "act7_merge_2" }]
+    },
+    {
+      "id": "act7_merge_2",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "الكاميرات متوقفة هنا.",
+      "choices": [{ "text": "next", "next": "act7_merge_3" }]
+    },
+    {
+      "id": "act7_merge_3",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "إذًا اجعلها تعمل.",
+      "choices": [{ "text": "next", "next": "act7_merge_4" }]
+    },
+    {
+      "id": "act7_merge_4",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "هناك عقدة شبكة قديمة لا تزال متصلة بالأنظمة الداخلية.",
+      "choices": [{ "text": "next", "next": "act7_merge_5" }]
+    },
+    {
+      "id": "act7_merge_5",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "يمكنني الاتصال بها. أعطني خمس دقائق.",
+      "choices": [{ "text": "next", "next": "act7_wait_1" }]
+    },
+    {
+      "id": "act7_wait_1",
+      "conversation": "robert",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "choices": [{ "text": "next", "next": "act7_merge_6" }]
+    },
+    {
+      "id": "act7_merge_6",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "تم تشغيل البث.",
+      "choices": [{ "text": "next", "next": "act7_merge_7" }]
+    },
+    {
+      "id": "act7_merge_7",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "أراه الآن.",
+      "choices": [{ "text": "next", "next": "act7_merge_8" }]
+    },
+    {
+      "id": "act7_merge_9",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "وجدت شيئًا.",
+      "choices": [{ "text": "next", "next": "act7_merge_10" }]
+    },
+    {
+      "id": "act7_merge_10",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "نظام أمني قديم… بالكاد يعمل.",
+      "choices": [{ "text": "next", "next": "act7_merge_11" }]
+    },
+    {
+      "id": "act7_merge_11",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "هذه لقطة منه.",
+      "choices": [{ "text": "next", "next": "act7_merge_12" }]
+    },
+    {
+      "id": "act7_merge_12",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "لقد دخل بالفعل.",
+      "choices": [{ "text": "next", "next": "act7_merge_13" }]
+    },
+    {
+      "id": "act7_merge_13",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "إذًا نحن متأخرون.",
+      "choices": [{ "text": "next", "next": "act7_merge_14" }]
+    },
+    {
+      "id": "act7_merge_14",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "ابقَ عليه.",
+      "choices": [{ "text": "next", "next": "act7_wait_2" }]
+    },
+    {
+      "id": "act7_wait_2",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 60,
+      "skippable": true,
+      "choices": [{ "text": "next", "next": "act7_jacob_1" }]
+    },
+    {
+      "id": "act7_jacob_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ستيفن",
+      "choices": [{ "text": "next", "next": "act7_jacob_2" }]
+    },
+    {
+      "id": "act7_jacob_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "قرأت الرسالة.",
+      "choices": [{ "text": "next", "next": "act7_jacob_3" }]
+    },
+    {
+      "id": "act7_jacob_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "أعتقد أنني أخطأت فهمها من قبل.",
+      "choices": [{ "text": "next", "next": "act7_jacob_4" }]
+    },
+    {
+      "id": "act7_jacob_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ليست مجرد توجيهات.",
+      "choices": [{ "text": "next", "next": "act7_jacob_5" }]
+    },
+    {
+      "id": "act7_jacob_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "إنها رسالة.",
+      "choices": [{ "text": "next", "next": "act7_jacob_6" }]
+    },
+    {
+      "id": "act7_jacob_6",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لقد تُركت لي لأجدها.",
+      "choices": [{ "text": "next", "next": "act7_jacob_7" }]
+    },
+    {
+      "id": "act7_jacob_7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "كنت تعرف بهذا، أليس كذلك؟",
+      "choices": [{ "text": "next", "next": "act7_jacob_8" }]
+    },
+    {
+      "id": "act7_jacob_8",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "كل هذا",
+      "choices": [{ "text": "next", "next": "act7_jacob_9" }]
+    },
+    {
+      "id": "act7_jacob_9",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لم يكن من أجل مساعدتي.",
+      "choices": [{ "text": "next", "next": "act7_jacob_10" }]
+    },
+    {
+      "id": "act7_jacob_10",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "بل كان للوصول إلى هنا.",
+      "choices": [{ "text": "next", "next": "act7_choices3" }]
+    },
+    {
+      "id": "act7_choices3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "",
+      "choices": [
+        { "text": "جاكوب، دعني أشرح.", "next": "act7_confess_p1" },
+        { "text": "…", "next": "act7_confess_p2" },
+        { "text": "أعتقد أن هناك أمورًا أهم يجب أن تركز عليها.", "next": "act7_confess_p3" }
+      ]
+    },
+    {
+      "id": "act7_confess_p1",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "لم أكن أعمل مع والدك، هذا صحيح.",
+      "choices": [{ "text": "next", "next": "act7_confess_2" }]
+    },
+    {
+      "id": "act7_confess_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "كنت أتبع ما وجده.",
+      "choices": [{ "text": "next", "next": "act7_confess_3" }]
+    },
+    {
+      "id": "act7_confess_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لقد استغليتني.",
+      "choices": [{ "text": "next", "next": "act7_confess_4" }]
+    },
+    {
+      "id": "act7_confess_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "أعطيتك طريقًا للدخول.",
+      "choices": [{ "text": "next", "next": "act7_confess_5" }]
+    },
+    {
+      "id": "act7_confess_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هذا ليس نفس الشيء.",
+      "choices": [{ "text": "next", "next": "act7_confess_6" }]
+    },
+    {
+      "id": "act7_confess_6",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "لا.",
+      "choices": [{ "text": "next", "next": "act7_confess_7" }]
+    },
+    {
+      "id": "act7_confess_7",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "ليس كذلك.",
+      "choices": [{ "text": "next", "next": "act7_confess_8" }]
+    },
+    {
+      "id": "act7_confess_8",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هذا مستوى آخر من التلاعب لا أستطيع تحمّله!",
+      "choices": [{ "text": "next", "next": "act7_confess_9" }]
+    },
+    {
+      "id": "act7_confess_9",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "وداعًا يا ستيفن!",
+      "choices": [{ "text": "next", "next": "act7_confess_10" }]
+    },
+    {
+      "id": "act7_confess_10",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "واحذف رقمي!",
+      "choices": [{ "text": "next", "next": "act7_confess_11" }]
+    },
+    {
+      "id": "act7_confess_11",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "جاكوب، انتظر!",
+      "choices": [{ "text": "next", "next": "act7_confess_12" }]
+    },
+    {
+      "id": "act7_confess_12",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "لست مضطرًا لأن تسامحني.",
+      "choices": [{ "text": "next", "next": "act7_confess_13" }]
+    },
+    {
+      "id": "act7_confess_13",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "لكنّك على حق… وأنا حقًا",
+      "choices": [{ "text": "next", "next": "act7_confess_14" }]
+    },
+    {
+      "id": "act7_confess_14",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "أحتاجك أن تفهم أنني آسف حقًا ولا أستطيع فعل شيء سوى الاعتذار.",
+      "choices": [{ "text": "next", "next": "act7_confess_15" }]
+    },
+    {
+      "id": "act7_confess_15",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "انظر، لست مضطرًا لإكمال هذا.",
+      "choices": [{ "text": "next", "next": "act7_confess_16" }]
+    },
+    {
+      "id": "act7_confess_16",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "لا أريد أي شيء متعلق بالكنز.",
+      "choices": [{ "text": "next", "next": "act7_confess_17" }]
+    },
+    {
+      "id": "act7_confess_17",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "جاكوب… بدأت أراك كأنك ابني.",
+      "choices": [{ "text": "next", "next": "act7_confess_18" }]
+    },
+    {
+      "id": "act7_confess_18",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "وربما التواصل معك جعلني أرتبط بك بهذه الطريقة.",
+      "choices": [{ "text": "next", "next": "act7_confess_19" }]
+    },
+    {
+      "id": "act7_confess_19",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "اسمع، إذا احتجت مساعدة في إكمال الرحلة… سأساعدك.",
+      "choices": [{ "text": "next", "next": "act7_confess_20" }]
+    },
+    {
+      "id": "act7_confess_20",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "وإن لم تفعل، فلا بأس أيضًا!",
+      "choices": [{ "text": "next", "next": "act7_confess_21" }]
+    },
+    {
+      "id": "act7_confess_21",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "ولا أمانع التخلي عن كل حق قد تمنحني إياه هذه الرحلة.",
+      "choices": [{ "text": "next", "next": "act7_wait_3" }]
+    },
+    {
+      "id": "act7_wait_3",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 120,
+      "skippable": true,
+      "choices": [{ "text": "next", "next": "act7_confess_22" }]
+    },
+    {
+      "id": "act7_confess_22",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "جاكوب!",
+      "choices": [{ "text": "next", "next": "act7_confess_23" }]
+    },
+    {
+      "id": "act7_confess_23",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "هل ما زلت هناك؟",
+      "choices": [{ "text": "next", "next": "act7_wait_4" }]
+    },
+    {
+      "id": "act7_wait_4",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 120,
+      "skippable": true,
+      "choices": [{ "text": "next", "next": "act7_confess_24" }]
+    },
+    {
+      "id": "act7_confess_24",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "قلت إنك ستساعدني، صحيح؟",
+      "choices": [{"text": "next", "next": "act7_confess_25"}]
+    },
+    {
+      "id": "act7_confess_25",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "نعم",
+      "choices": [{"text": "next", "next": "act7_confess_26"}]
+    },
+    {
+      "id": "act7_confess_26",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "إذًا لنُكمل ما بدأناه!",
+      "choices": [{"text": "next", "next": "act7_confess_27"}]
+    },
+    {
+      "id": "act7_confess_27",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "يسعدني سماع ذلك.",
+      "choices": [{"text": "next", "next": "act7_merge_wait_1"}]
+    },
+    {
+      "id": "act7_confess_p2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "مثل ماذا؟",
+      "choices": [{"text": "next", "next": "act7_confess2"}]
+    },
+    {
+      "id": "act7_confess2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "فكّر في هذا قليلًا.",
+      "choices": [{"text": "next", "next": "act7_confess3"}]
+    },
+    {
+      "id": "act7_confess3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "إذا واصلت البحث عن الكنز، يمكننا أن نتقاسم كل شيء.",
+      "choices": [{"text": "next", "next": "act7_confess4"}]
+    },
+    {
+      "id": "act7_confess4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ولماذا أقاسمه معك؟",
+      "choices": [{"text": "next", "next": "act7_confess5"}]
+    },
+    {
+      "id": "act7_confess5",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "لأنني ساعدتك في الوصول إليه!",
+      "choices": [{"text": "next", "next": "act7_confess6"}]
+    },
+    {
+      "id": "act7_confess6",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "الأمر يعود لك!",
+      "choices": [{"text": "next", "next": "act7_confess7"}]
+    },
+    {
+      "id": "act7_confess7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "وإلا ماذا؟",
+      "choices": [{"text": "next", "next": "act7_confess8"}]
+    },
+    {
+      "id": "act7_confess8",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 1,
+      "skippable": true,
+      "choices": [{ "text": "next", "next": "act7_confess9" }]
+    },
+    {
+      "id": "act7_confess9",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "وإلا سأنهي حياتك!",
+      "choices": [{"text": "next", "next": "act7_confess10"}]
+    },
+    {
+      "id": "act7_confess10",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "أنا أراقبك يا جاكوب!",
+      "choices": [{"text": "next", "next": "act7_confess11"}]
+    },
+    {
+      "id": "act7_confess11",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "robert_tied_to_chair",
+      "choices": [
+        { "text": "next", "next": "act7_confess12" }
+      ]
+    },
+    {
+      "id": "act7_confess12",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هل تقصد هذا؟",
+      "choices": [{"text": "next", "next": "act7_confess13"}]
+    },
+    {
+      "id": "act7_confess13",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هكذا ستسير الأمور!",
+      "choices": [{"text": "next", "next": "act7_confess14"}]
+    },
+    {
+      "id": "act7_confess14",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ستساعدني للوصول إلى الكنز، وإلا سيموت!",
+      "choices": [{"text": "next", "next": "act7_confess15"}]
+    },
+    {
+      "id": "act7_confess15",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "اقتله!",
+      "choices": [{"text": "next", "next": "act7_confess16"}]
+    },
+    {
+      "id": "act7_confess16",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "لا، انتظر! سأفعل ما تريد!",
+      "choices": [{"text": "next", "next": "game_end_4"}]
+    },
+    {
+      "id": "game_end_4",
+      "conversation": "system",
+      "speaker": "SYSTEM",
+      "text": "",
+      "choices": []
+    },
+    {
+      "id": "act7_confess_p3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "نعم! أنت على حق.",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_1" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "نعم، سأغادر.",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_2" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "حظًا موفقًا في رحلتك!",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_3" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "هل تريد حقًا المغادرة الآن؟",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_4" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "أعني أنك وصلت إلى منتصف الطريق بالفعل.",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_5" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لماذا أرغب في ملاحقة شيء تريد أن تأخذه؟",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_6" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_6",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "اذهب وابحث عنه بنفسك.",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_7" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_7",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "بالنسبة لك، هذا ليس مجرد مال أو ثروة.",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_8" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_8",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "بل هو تحقيق إرث والدك!",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_9" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_9",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "أنا أوجهك، وأنت تجد الكنز، ثم نتقاسمه!",
+      "choices": [
+        { "text": "next", "next": "act7_confess_wait_1" }
+      ]
+    },
+    {
+      "id": "act7_confess_wait_1",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_10" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_10",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "سأفكر في الأمر.",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_11" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_11",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لكنني لا أعدك بأي شيء.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_wait_1" }
+      ]
+    },
+    {
+      "id": "act7_merge_wait_1",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 120,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act7_merge_1" }
+      ]
+    },
+    {
+      "id": "act7_merge_1",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "جاكوب؟",
+      "choices": [
+        { "text": "next", "next": "act7_merge_2" }
+      ]
+    },
+    {
+      "id": "act7_merge_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "هل ما زلت هناك؟",
+      "choices": [
+        { "text": "next", "next": "act7_merge_wait_2" }
+      ]
+    },
+    {
+      "id": "act7_merge_wait_2",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "صمت...",
+      "waitTimeMinutes": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act7_merge_3" }
+      ]
+    },
+    {
+      "id": "act7_merge_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "واصلت التقدم.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_4" }
+      ]
+    },
+    {
+      "id": "act7_merge_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لم أتوقف.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_5" }
+      ]
+    },
+    {
+      "id": "act7_merge_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "كنت بحاجة لرؤية النهاية… بنفسي.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_6" }
+      ]
+    },
+    {
+      "id": "act7_merge_6",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "وجدت شيئًا.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_7" }
+      ]
+    },
+    {
+      "id": "act7_merge_7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "إنه أعمق من كل ما سبق.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_media_1" }
+      ]
+    },
+    {
+      "id": "act7_merge_media_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "narrow_passage",
+      "choices": [
+        { "text": "next", "next": "act7_merge_8" }
+      ]
+    },
+    {
+      "id": "act7_merge_8",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "إلى أين يؤدي؟",
+      "choices": [
+        { "text": "next", "next": "act7_merge_9" }
+      ]
+    },
+    {
+      "id": "act7_merge_9",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لا أعرف بعد.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_10" }
+      ]
+    },
+    {
+      "id": "act7_merge_10",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لكن يبدو أن هذه هي النهاية.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_wait_3" }
+      ]
+    },
+    {
+      "id": "act7_merge_wait_3",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act7_merge_11" }
+      ]
+    },
+    {
+      "id": "act7_merge_11",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هناك باب.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_12" }
+      ]
+    },
+    {
+      "id": "act7_merge_12",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ليس مثل الآخرين.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_13" }
+      ]
+    },
+    {
+      "id": "act7_merge_13",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "هذا مختلف… إنه مغلق بإحكام.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_media_2" }
+      ]
+    },
+    {
+      "id": "act7_merge_media_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "vault_door",
+      "choices": [
+        { "text": "next", "next": "act7_merge_14" }
+      ]
+    },
+    {
+      "id": "act7_merge_14",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "البوصلة… إنها تناسب هنا.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_wait_4" }
+      ]
+    },
+    {
+      "id": "act7_merge_wait_4",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 3,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act7_merge_15" }
+      ]
+    },
+    {
+      "id": "act7_merge_15",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ستيفن… هذا كان المفتاح طوال الوقت.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_16" }
+      ]
+    },
+    {
+      "id": "act7_merge_16",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "إنه يتحرك… الباب ينفتح.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_wait_6" }
+      ]
+    },
+    {
+      "id": "act7_merge_wait_6",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act7_merge_17" }
+      ]
+    },
+    {
+      "id": "act7_merge_17",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "أنا بالداخل.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_18" }
+      ]
+    },
+    {
+      "id": "act7_merge_18",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "إنه حقيقي… الكنز هنا فعلًا.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_media_3" }
+      ]
+    },
+    {
+      "id": "act7_merge_media_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "treasure_vault",
+      "choices": [
+        { "text": "next", "next": "act7_merge_19" }
+      ]
+    },
+    {
+      "id": "act7_merge_19",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "والدي… لم يكن يطارد وهمًا.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_20" }
+      ]
+    },
+    {
+      "id": "act7_merge_20",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "أنت من أوصلني إلى هنا.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_21" }
+      ]
+    },
+    {
+      "id": "act7_merge_21",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "سواء وثقت بك أم لا… كنت جزءًا من هذا.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_22" }
+      ]
+    },
+    {
+      "id": "act7_merge_22",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "إذًا أخبرني يا ستيفن… ماذا سيحدث الآن؟",
+      "choices": [
+        { "text": "خذه. لقد كان لك دائمًا.", "next": "game_end_hero" },
+        { "text": "لن تخرج من هذا المكان به.", "next": "game_end_control" }
+      ]
+    },
+    {
+      "id": "game_end_hero",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "بعد كل هذا؟",
+      "choices": [
+        { "text": "next", "next": "game_end_hero_1" }
+      ]
+    },
+    {
+      "id": "game_end_hero_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ستدعني أغادر ببساطة؟",
+      "choices": [
+        { "text": "next", "next": "game_end_hero_2" }
+      ]
+    },
+    {
+      "id": "game_end_hero_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "لم يكن هذا يومًا لي لأخذه.",
+      "choices": [
+        { "text": "next", "next": "game_end_hero_wait" }
+      ]
+    },
+    {
+      "id": "game_end_hero_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لا أفهمك.",
+      "choices": [
+        { "text": "next", "next": "game_end_hero_4" }
+      ]
+    },
+    {
+      "id": "game_end_hero_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "لست بحاجة إلى ذلك.",
+      "choices": [
+        { "text": "next", "next": "game_end_hero_5" }
+      ]
+    },
+    {
+      "id": "game_end_hero_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "سأغادر.",
+      "choices": [
+        { "text": "next", "next": "game_end_hero_6" }
+      ]
+    },
+    {
+      "id": "game_end_hero_6",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "معه… ومع قصة والدي.",
+      "choices": [
+        { "text": "next", "next": "game_end_hero_7" }
+      ]
+    },
+    {
+      "id": "game_end_hero_7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "شكرًا لك يا ستيفن.",
+      "choices": [
+        { "text": "next", "next": "game_end_hero_8" }
+      ]
+    },
+    {
+      "id": "game_end_hero_8",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "تهانينا على فوزك.",
+      "choices": [
+        { "text": "next", "next": "game_end_5"}
+      ]
+    },
+    {
+      "id": "game_end_5",
+      "conversation": "system",
+      "speaker": "SYSTEM",
+      "text": "",
+      "choices": []
+    },
+    {
+      "id": "game_end_control",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "كان لدي شعور بذلك.",
+      "choices": [
+        { "text": "next", "next": "game_end_control_1" }
+      ]
+    },
+    {
+      "id": "game_end_control_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "لم يكن هذا لمساعدتي.",
+      "choices": [
+        { "text": "next", "next": "game_end_control_2" }
+      ]
+    },
+    {
+      "id": "game_end_control_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "ابتعد عنه.",
+      "choices": [
+        { "text": "next", "next": "game_end_control_3" }
+      ]
+    },
+    {
+      "id": "game_end_control_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "أو ماذا؟",
+      "choices": [
+        { "text": "next", "next": "game_end_control_wait" }
+      ]
+    },
+    {
+      "id": "game_end_control_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "لن تخرج من هناك.",
+      "choices": [
+        { "text": "next", "next": "game_end_control_5" }
+      ]
+    },
+    {
+      "id": "game_end_control_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "إذًا أعتقد",
+      "choices": [
+        { "text": "next", "next": "game_end_control_6" }
+      ]
+    },
+    {
+      "id": "game_end_control_6",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "أنني سأنهيها كما فعل هو.",
+      "choices": [
+        { "text": "next", "next": "game_end_control_7" }
+      ]
+    },
+    {
+      "id": "game_end_control_7",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "الاتصال غير مستقر…",
+      "choices": [
+        { "text": "next", "next": "game_end_control_8" }
+      ]
+    },
+    {
+      "id": "game_end_control_8",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "ستيفن!",
+      "choices": [
+        { "text": "next", "next": "game_end_control_silence" }
+      ]
+    },
+
+    {
+      "id": "game_end_control_silence",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeSeconds": 10,
+      "choices": [
+        { "text": "next", "next": "game_end_6" }
+      ]
+    },
+    {
+      "id": "game_end_6",
+      "conversation": "system",
+      "speaker": "SYSTEM",
+      "text": "",
+      "choices": []
+    }
+  ]
+}
