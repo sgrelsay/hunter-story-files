@@ -1,0 +1,4365 @@
+{
+  "start": "act0_1",
+  "nodes": [
+    {
+      "id": "act0_1",
+      "speaker": "Steven",
+      "text": "Jacob Stefan was a little boy when his father had disappeared.",
+      "choices": [
+        {
+          "text": "Continue",
+          "next": "act0_2"
+        }
+      ]
+    },
+    {
+      "id": "act0_2",
+      "speaker": "Steven",
+      "text": "His father Stefan left for work one day and he never returned.",
+      "choices": [
+        {
+          "text": "Continue",
+          "next": "act0_3"
+        }
+      ]
+    },
+    {
+      "id": "act0_3",
+      "speaker": "Steven",
+      "text": "Mrs Marylan whose Jacob’s mom reported to the police about the long-lasting disappearance of her husband.",
+      "choices": [
+        {
+          "text": "Continue",
+          "next": "act0_4"
+        }
+      ]
+    },
+    {
+      "id": "act0_4",
+      "speaker": "Steven",
+      "text": "Days and weeks and months passed by with no signs of Stefan’s existence.",
+      "choices": [
+        {
+          "text": "Continue",
+          "next": "act0_5"
+        }
+      ]
+    },
+    {
+      "id": "act0_5",
+      "speaker": "Steven",
+      "text": "The police continued investigating his sudden disappearance, but ultimately concluded that he was dead, despite never finding his body.",
+      "choices": [
+        {
+          "text": "Continue",
+          "next": "act0_6"
+        }
+      ]
+    },
+    {
+      "id": "act0_6",
+      "speaker": "Steven",
+      "text": "Time made Jacob able to live without his father and him being young made It easier for him to move on.",
+      "choices": [
+        {
+          "text": "Continue",
+          "next": "act0_7"
+        }
+      ]
+    },
+    {
+      "id": "act0_7",
+      "speaker": "Steven",
+      "text": "But that didn’t prepare him for losing his mother.",
+      "choices": [
+        {
+          "text": "Continue",
+          "next": "act0_8"
+        }
+      ]
+    },
+    {
+      "id": "act0_8",
+      "speaker": "Steven",
+      "text": "20 years later the boy got a phone call from the hospital.",
+      "choices": [
+        {
+          "text": "Continue",
+          "next": "act0_9"
+        }
+      ]
+    },
+    {
+      "id": "act0_9",
+      "speaker": "Steven",
+      "text": "They informed him that his mother had passed away from natural causes.",
+      "choices": [
+        {
+          "text": "Continue",
+          "next": "act0_10"
+        }
+      ]
+    },
+    {
+      "id": "act0_10",
+      "speaker": "Steven",
+      "text": "The boy was devastated and couldn’t cope.",
+      "choices": [
+        {
+          "text": "Continue",
+          "next": "act0_11"
+        }
+      ]
+    },
+    {
+      "id": "act0_11",
+      "speaker": "Steven",
+      "text": "His mother was the only family he got.",
+      "choices": [
+        {
+          "text": "Continue",
+          "next": "act0_12"
+        }
+      ]
+    },
+    {
+      "id": "act0_12",
+      "speaker": "Steven",
+      "text": "Or at least that’s what he thought.",
+      "choices": [
+        {
+          "text": "Continue",
+          "next": "act0_13"
+        }
+      ]
+    },
+    {
+      "id": "act0_13",
+      "speaker": "Steven",
+      "text": "I Steven Machievelle Consider myself a part of the Stefan Family.",
+      "choices": [
+        {
+          "text": "Continue",
+          "next": "act0_14"
+        }
+      ]
+    },
+    {
+      "id": "act0_14",
+      "speaker": "Steven",
+      "text": "I am The Stefan's family Lawyer.",
+      "choices": [
+        {
+          "text": "Continue",
+          "next": "act0_15"
+        }
+      ]
+    },
+    {
+      "id": "act0_15",
+      "speaker": "Steven",
+      "text": "Or at least that’s how I will introduce myself.",
+      "choices": [
+        {
+          "text": "Continue",
+          "next": "chat_start"
+        }
+      ]
+    },
+
+
+    {
+      "id": "chat_start",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Hi Jacob, this is Steven. We met at Mrs Marylan’s funeral the other day.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_1"
+        }
+      ]
+    },
+    {
+      "id": "act1_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Hi Steven.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_2"
+        }
+      ]
+    },
+    {
+      "id": "act1_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Is everything alright?",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_3"
+        }
+      ]
+    },
+    {
+      "id": "act1_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Yes. I just must discuss with you some important matter! If that's okay?",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_choice1"
+        }
+      ]
+    },
+    {
+      "id": "act1_choice1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Yes, of course.",
+      "choices": [
+        {
+          "text": "There’s something your mother never told you.",
+          "next": "act1_p1_1"
+        },
+        {
+          "text": "Before I explain, I need to ask about your father.",
+          "next": "act1_p2_1"
+        },
+        {
+          "text": "There is some unfinished business that we need to talk about!",
+          "next": "act1_p3_1"
+        }
+      ]
+    },
+    {
+      "id": "act1_p1_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "What do you mean?",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p1_2"
+        }
+      ]
+    },
+    {
+      "id": "act1_p1_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Your father wasn’t just a journalist, Jacob.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p1_3"
+        }
+      ]
+    },
+    {
+      "id": "act1_p1_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "He owned something that never appeared in his public life.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p1_4"
+        }
+      ]
+    },
+    {
+      "id": "act1_p1_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "What is it?",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p1_5"
+        }
+      ]
+    },
+    {
+      "id": "act1_p1_5",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "A property — quiet, separate.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p1_6"
+        }
+      ]
+    },
+    {
+      "id": "act1_p1_6",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "I believe it was connected to his research activities.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p1_7"
+        }
+      ]
+    },
+    {
+      "id": "act1_p1_7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Research…? My mother never mentioned anything about a research.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_merge"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "What about him?",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p2_2"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Did he ever mention keeping his work separate from home? Somewhere he could “focus”?",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p2_3"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I don’t think so!",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p2_4"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "He did travel a lot though. From what I remember.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p2_5"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_5",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Do you know where he travelled?",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p2_6"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_6",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Did he ever stay somewhere repeatedly? Same town, same building?",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p2_7"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I don’t remember.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p2_8"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_8",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "That’s alright.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p2_9"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_9",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "I recently uncovered documentation referencing a secondary asset tied to his work.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_p2_10"
+        }
+      ]
+    },
+    {
+      "id": "act1_p2_10",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "I’m trying to determine whether you were ever told about it.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_merge"
+        }
+      ]
+    },
+    {
+      "id": "act1_p3_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Unfinished? What do you mean?",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_merge"
+        }
+      ]
+    },
+    {
+      "id": "act1_merge",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "During the estate review, I came across reference to an undeclared asset connected to your father.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_merge2"
+        }
+      ]
+    },
+    {
+      "id": "act1_merge2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "It appears it was informally transferred to your mother after his disappearance. And with her passing… it now legally passes to you.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_merge3"
+        }
+      ]
+    },
+    {
+      "id": "act1_merge3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Undeclared? If there’s no address, how are we supposed to find it?",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_merge4"
+        }
+      ]
+    },
+    {
+      "id": "act1_merge4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "That’s why I need to know what you remember.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_merge5"
+        }
+      ]
+    },
+    {
+      "id": "act1_merge5",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Your father may have mentioned something to you.",
+      "choices": [
+        {
+          "text": "Think carefully. Even small details matter.",
+          "next": "act1_mem1"
+        },
+        {
+          "text": "Was there somewhere your mother hated him going?",
+          "next": "act1_mem2"
+        },
+        {
+          "text": "Did he leave at strange times?",
+          "next": "act1_mem3"
+        }
+      ]
+    },
+    {
+      "id": "act1_mem1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "He never mentioned anything!",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_mem1_1"
+        }
+      ]
+    },
+    {
+      "id": "act1_mem1_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "But he always had to leave for work. I barely saw him",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_mem1_2"
+        }
+      ]
+    },
+
+    {
+      "id": "act1_mem1_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Do you know where is the area he used to work in?",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_1"
+        }
+      ]
+    },
+
+    {
+      "id": "act1_mem2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Yes! I remember i went there when i was younger ",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_mem2_1"
+        }
+      ]
+    },
+    {
+      "id": "act1_mem2_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "It was quit far from home ",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_mem2_2"
+        }
+      ]
+    },
+
+    {
+      "id": "act1_mem2_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "“That place” do you remember anything? a sign? a road?",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_1"
+        }
+      ]
+    },
+
+    {
+      "id": "act1_mem3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Not really I barely remember! ",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_mem3_1"
+        }
+      ]
+    },
+    {
+      "id": "act1_mem3_1",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "When your father came back from work did he smell like anything? Smoke? Sea? Damp stone?",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_1"
+        }
+      ]
+    },
+    {
+      "id": "act1_converge_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I don't know but I remember one thing!",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_2"
+        }
+      ]
+    },
+    {
+      "id": "act1_converge_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "There was an old house outside the city.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_3"
+        }
+      ]
+    },
+    {
+      "id": "act1_converge_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Near… Ravenhill Road.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_4"
+        }
+      ]
+    },
+    {
+      "id": "act1_converge_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Ravenhill Road.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_5"
+        }
+      ]
+    },
+    {
+      "id": "act1_converge_5",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "That could be it.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_6"
+        }
+      ]
+    },
+    {
+      "id": "act1_converge_6",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Can you go there?",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_7"
+        }
+      ]
+    },
+    {
+      "id": "act1_converge_7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Now?",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_8"
+        }
+      ]
+    },
+    {
+      "id": "act1_converge_8",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "If you're able to.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act1_converge_9"
+        }
+      ]
+    },
+    {
+      "id": "act1_converge_9",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Okay. I’ll go.",
+      "choices": [
+        { "text": "next", "next": "act2_time_wait_1" }
+      ]
+    },
+    {
+      "id": "act2_time_wait_1",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 60,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_1" }
+      ]
+    },
+    {
+      "id": "act2_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Hi Steven… this area is strange.",
+      "choices": [
+        { "text": "next", "next": "act2_2" }
+      ]
+    },
+    {
+      "id": "act2_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I don’t remember my father ever bringing us here.",
+      "choices": [
+        { "text": "next", "next": "act2_3" }
+      ]
+    },
+    {
+      "id": "act2_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Do you remember where the house was exactly? Or anything about this area?",
+      "choices": [
+        { "text": "next", "next": "act2_silence_1" }
+      ]
+    },
+
+    {
+      "id": "act2_silence_1",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 1,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_silence_2" }
+      ]
+    },
+
+    {
+      "id": "act2_silence_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Jacob? Why aren't you responding… is everything okay?",
+      "choices": [
+        { "text": "next", "next": "notify_robert" }
+      ]
+    },
+
+    {
+      "id": "notify_robert",
+      "conversation": "jacob",
+      "event": {
+        "type": "notify",
+        "targetConversation": "robert",
+        "text": "Robert: Sir,I have eyes on Jacob. What would you like us to do now?"
+      },
+      "choices": [
+        { "text": "next", "next": "robert_1" }
+      ]
+    },
+
+    {
+      "id": "robert_1",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Sir, I have eyes on Jacob. what would you like us to do now?",
+      "choices": [
+        { "text": "next", "next": "robert_2" }
+      ]
+    },
+
+    {
+      "id": "robert_2",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Do you want me closer?",
+      "choices": [
+        { "text": "Stay back. Just watch him.", "next": "robert_choice1" },
+        { "text": "Move closer. I want eyes on him.", "next": "robert_choice2" },
+        { "text": "If he runs, stop him.", "next": "robert_choice3" }
+      ]
+    },
+    {
+      "id": "robert_choice1",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Understood. I’ll stay in the trees.",
+      "choices": [ { "text": "next", "next": "act2_resume" }]
+    },
+    {
+      "id": "robert_choice2",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Moving in. I’ll send images.",
+      "choices": [ { "text": "next", "next": "act2_resume" }]
+    },
+    {
+      "id": "robert_choice3",
+      "conversation": "robert",
+      "text": "Noted Sir!",
+      "event": {
+        "type": "notify",
+        "targetConversation": "jacob",
+        "text": "Jacob: I think I found the house."
+      },
+      "choices": [ { "text": "next", "next": "act2_resume" }]
+    },
+    {
+      "id": "act2_resume",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I think I found the house.",
+      "choices": [
+        { "text": "next", "next": "act2_resume_1" }
+      ]
+    },
+    {
+      "id": "act2_resume_1",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Are you inside?",
+      "choices": [
+        { "text": "next", "next": "act2_resume_2" }
+      ]
+    },
+    {
+      "id": "act2_resume_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Not yet. The door looks old.",
+      "choices": [
+        { "text": "next", "next": "act2_resume_3" }
+      ]
+    },
+    {
+      "id": "act2_resume_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "ravenhill_sign",
+      "choices": [
+        { "text": "next", "next": "act2_resume_4" }
+      ]
+    },
+    {
+      "id": "act2_resume_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "That plaque…",
+      "choices": [
+        { "text": "next", "next": "act2_resume_5" }
+      ]
+    },
+    {
+      "id": "act2_resume_5",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Okay. Go in slowly.",
+      "choices": [
+        { "text": "next", "next": "act2_resume_6" }
+      ]
+    },
+    {
+      "id": "act2_resume_6",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I’m at the front door! should I open it?",
+      "choices": [
+        { "text": "next", "next": "act2_choices1" }
+      ]
+    },
+    {
+      "id": "act2_choices1",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Hold on, There are a few ways this could go.",
+      "choices": [
+        { "text": "Try the door gently. Don't force it.", "next": "act2_entry_gentle_1" },
+        { "text": "Look for a side entrance. Windows, cellar doors.", "next": "act2_entry_side_1" },
+        { "text": "Force it open.", "next": "act2_entry_force_1" }
+      ]
+    },
+    {
+      "id": "act2_entry_gentle_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Alright! I’ll try the handle slowly.",
+      "waitTimeSeconds": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_entry_gentle_2" }
+      ]
+    },
+    {
+      "id": "act2_entry_gentle_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "It’s unlocked",
+      "waitTimeSeconds": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_entry_gentle_3" }
+      ]
+    },
+    {
+      "id": "act2_entry_gentle_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I think someone recently came in here!",
+      "choices": [
+        { "text": "next", "next": "act2_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_entry_side_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I’ll check around… there might be another way in.",
+      "waitTimeSeconds": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_entry_side_2" }
+      ]
+    },
+    {
+      "id": "act2_entry_side_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "There’s a back door with scratches",
+      "waitTimeSeconds": 50,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_entry_side_3" }
+      ]
+    },
+    {
+      "id": "act2_entry_side_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "This place isn’t as abandoned as I thought it would be.",
+      "choices": [
+        { "text": "next", "next": "act2_entry_side_4" }
+      ]
+    },
+
+
+    {
+      "id": "act2_entry_side_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "There is Food in the Fridge that's not spoiled",
+      "waitTimeSeconds": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_entry_force_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Alright… I’ll force it open.",
+      "waitTimeSeconds": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_entry_force_2" }
+      ]
+    },
+    {
+      "id": "act2_entry_force_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I shoved it!",
+      "waitTimeSeconds": 3,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_entry_force_3" }
+      ]
+    },
+    {
+      "id": "act2_entry_force_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Damn it…",
+      "waitTimeSeconds": 3,
+      "choices": [
+        { "text": "next", "next": "act2_entry_force_4" }
+      ]
+    },
+    {
+      "id": "act2_entry_force_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I cut my hand on something sharp.",
+      "choices": [
+        { "text": "next", "next": "act2_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_merge_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I’m inside. It smells like dust and… metal.",
+      "choices": [
+        { "text": "next", "next": "act2_merge_2" }
+      ]
+    },
+    {
+      "id": "act2_merge_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Find his study. Desks. Drawers. Anything marked.",
+      "choices": [
+        { "text": "next", "next": "act2_merge_3" }
+      ]
+    },
+    {
+      "id": "act2_merge_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "There’s a desk. And a locked drawer.",
+      "choices": [
+        { "text": "next", "next": "act2_choices2" }
+      ]
+    },
+    {
+      "id": "act2_choices2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Hold on. There are a few ways this could go.",
+      "choices": [
+        { "text": "Don’t break it. Search for a key.", "next": "act2_drawer_key_1" },
+        { "text": "Leave it. Focus on open notes first.", "next": "act2_drawer_notes_1" },
+        { "text": "Break it open. We don’t have time.", "next": "act2_drawer_break_1" }
+      ]
+    },{
+      "id": "act2_drawer_key_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I Found a key under a loose floorboard",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_key_2" }
+      ]
+    },
+    {
+      "id": "act2_drawer_key_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "That’s too convenient.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_drawer_notes_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Fine. I’ll check the open papers first.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_notes_2" }
+      ]
+    },
+    {
+      "id": "act2_drawer_notes_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "There are maps! But something feels missing.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_drawer_break_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I forced it open!",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_break_2" }
+      ]
+    },
+    {
+      "id": "act2_drawer_break_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "There’s blood on the inside wood",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_break_3" }
+      ]
+    },
+    {
+      "id": "act2_drawer_break_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "That’s not old blood.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I found some papers, maps and a  journal.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_2" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "It’s not journalism. It’s coordinates.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_3" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Read me the last entry.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_4" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "“Site C—erased from records. If I’m followed, return to the salt-mark.”",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_5" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_5",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Salt-mark?",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_6" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_6",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "There’s a symbol drawn. Like a triangle with a line through it.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_7" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_7",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Show me!",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_8" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_8",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "journal_page_symbol",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_9" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_9",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "That’s a route marker.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_10" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_10",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Jacob, your father was tracking something hidden.",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_11" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_11",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Why didn’t he finish it?",
+      "choices": [
+        { "text": "next", "next": "act2_drawer_merge_12" }
+      ]
+    },
+    {
+      "id": "act2_drawer_merge_12",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "His notes stop suddenly. It's Like he was interrupted.",
+      "choices": [
+        { "text": "next", "next": "act2_choices3" }
+      ]
+    },
+    {
+      "id": "act2_choices3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Hold on. There are a few ways this could go.",
+      "choices": [
+        { "text": "It doesn’t matter why. Focus on what he left behind.", "next": "act2_father_frame_1" },
+        { "text": "He stopped on purpose. Some knowledge gets people killed.", "next": "act2_father_frame_2" },
+        { "text": "He might of been betrayed by someone.", "next": "act2_father_frame_3" }
+      ]
+    },
+    {
+      "id": "act2_father_frame_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "That’s not comforting.",
+      "choices": [
+        { "text": "next", "next": "act2_father_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_father_frame_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Killed? Steven, what exactly did my father get into?",
+      "choices": [
+        { "text": "next", "next": "act2_father_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_father_frame_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Betrayed?",
+      "choices": [
+        { "text": "next", "next": "act2_father_frame_4" }
+      ]
+    },
+    {
+      "id": "act2_father_frame_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "By who?",
+      "choices": [
+        { "text": "next", "next": "act2_father_frame_5" }
+      ]
+    },
+    {
+      "id": "act2_father_frame_5",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "That’s what we’re trying to find out.",
+      "choices": [
+        { "text": "next", "next": "act2_father_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_father_merge_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "So what do I do?",
+      "choices": [
+        { "text": "next", "next": "act2_father_merge_2" }
+      ]
+    },
+    {
+      "id": "act2_father_merge_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Follow the trail.",
+      "choices": [
+        { "text": "next", "next": "act2_father_merge_3" }
+      ]
+    },
+    {
+      "id": "act2_father_merge_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "And don’t stay in that house too long.",
+      "choices": [
+        { "text": "next", "next": "act2_father_merge_4" }
+      ]
+    },
+    {
+      "id": "act2_father_merge_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "okay!",
+      "choices": [
+        { "text": "next", "next": "act2_wait_1" }
+      ]
+    },
+    {
+      "id": "act2_wait_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "1 hour later...",
+      "waitTimeMinutes": 60,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_notify_robert_1" }
+      ]
+    },
+    {
+      "id": "act2_notify_robert_1",
+      "conversation": "jacob",
+      "event": {
+        "type": "notify",
+        "targetConversation": "robert",
+        "text": "Robert: He’s leaving the property."
+      },
+      "choices": [
+        { "text": "next", "next": "robert_3" }
+      ]
+    },
+    {
+      "id": "robert_3",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "He’s leaving the property.",
+      "choices": [
+        { "text": "next", "next": "robert_4" }
+      ]
+    },
+    {
+      "id": "robert_4",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "You seem different today sir.",
+      "choices": [
+        { "text": "next", "next": "robert_5" }
+      ]
+    },
+    {
+      "id": "robert_5",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Different how?",
+      "choices": [
+        { "text": "next", "next": "robert_6" }
+      ]
+    },
+    {
+      "id": "robert_6",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "You seem less certain.",
+      "choices": [
+        { "text": "next", "next": "robert_choices4" }
+      ]
+    },
+    {
+      "id": "robert_choices4",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "choices": [
+        { "text": "Just track him.", "next": "robert_loyalty_1" },
+        { "text": "He reminds me of someone.", "next": "robert_loyalty_2" },
+        { "text": "If he finds the vault before we’re ready, you intervene.", "next": "robert_loyalty_3" }
+      ]
+    },
+    {
+      "id": "robert_loyalty_1",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Understood.",
+      "choices": [
+        { "text": "next", "next": "act2_wait_2" }
+      ]
+    },
+    {
+      "id": "robert_loyalty_2",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "You’re getting attached. That’s dangerous.",
+      "choices": [
+        { "text": "next", "next": "robert_loyalty_4" }
+      ]
+    },
+    {
+      "id": "robert_loyalty_4",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Just focus on what I tell you",
+      "choices": [
+        { "text": "next", "next": "robert_loyalty_5" }
+      ]
+    },
+    {
+      "id": "robert_loyalty_5",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Yes, Sir!",
+      "choices": [
+        { "text": "next", "next": "act2_wait_2" }
+      ]
+    },
+    {
+      "id": "robert_loyalty_3",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Noted Sir!",
+      "choices": [
+        { "text": "next", "next": "act2_wait_2" }
+      ]
+    },
+    {
+      "id": "act2_wait_2",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "2 hours later...",
+      "waitTimeMinutes": 120,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_resume_13" }
+      ]
+    },
+    {
+      "id": "act2_resume_13",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Steven! I’m leaving.",
+      "choices": [
+        { "text": "next", "next": "act2_resume_14" }
+      ]
+    },
+    {
+      "id": "act2_resume_14",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I have the journal and the photo of the symbol.",
+      "waitTimeMinutes": 20,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_resume_15" }
+      ]
+    },
+    {
+      "id": "act2_resume_15",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Good. Where are you now?",
+      "choices": [
+        { "text": "next", "next": "act2_resume_16" }
+      ]
+    },
+    {
+      "id": "act2_resume_16",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Near the road. My car’s ahead.",
+      "choices": [
+        { "text": "next", "next": "act2_resume_17" }
+      ]
+    },
+    {
+      "id": "act2_resume_17",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Steven",
+      "choices": [
+        { "text": "next", "next": "act2_resume_18" }
+      ]
+    },
+
+    {
+      "id": "act2_resume_18",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I think someone is watching me.",
+      "choices": [
+        { "text": "next", "next": "act2_resume_19" }
+      ]
+    },
+    {
+      "id": "act2_resume_19",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Don't panic be calm! what do they look like?",
+      "choices": [
+        { "text": "next", "next": "act2_resume_20" }
+      ]
+    },
+    {
+      "id": "act2_resume_20",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "They're two men wearing Hoodies. They are following me!",
+      "choices": [
+        { "text": "next", "next": "act2_choices4" }
+      ]
+    },
+    {
+      "id": "act2_choices4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Hold on. There are a few ways this could go.",
+      "choices": [
+        { "text": "Go back inside the house. Lock the door.", "next": "act2_survival_1" },
+        { "text": "Run to your car. Don’t hesitate.", "next": "act2_survival_2" },
+        { "text": "Grab anything near you and hit them.", "next": "act2_survival_3" }
+      ]
+    },
+    {
+      "id": "act2_survival_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I’m back inside. I locked the door.",
+      "choices": [
+        { "text": "next", "next": "act2_survival_1_2" }
+      ]
+    },
+    {
+      "id": "act2_survival_1_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "They’re trying the handle.",
+      "choices": [
+        { "text": "next", "next": "act2_survival_1_3" }
+      ]
+    },
+    {
+      "id": "act2_survival_1_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Stay silent. Find another exit.",
+      "choices": [
+        { "text": "next", "next": "act2_survival_1_4" }
+      ]
+    },
+    {
+      "id": "act2_survival_1_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "There’s a window near office room. I'm going to clim down.",
+      "waitTimeMinutes": 20,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_escape_1" }
+      ]
+    },
+    {
+      "id": "act2_survival_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I’m gonna run.",
+      "waitTimeMinutes": 20,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_survival_2_2" }
+      ]
+    },
+    {
+      "id": "act2_survival_2_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Steven, They’re coming after me!",
+      "choices": [
+        { "text": "next", "next": "act2_survival_2_3" }
+      ]
+    },
+    {
+      "id": "act2_survival_2_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Get in. Lock the doors and leave.",
+      "choices": [
+        { "text": "next", "next": "act2_survival_2_4" }
+      ]
+    },
+    {
+      "id": "act2_survival_2_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "waitTimeMinutes": 20,
+      "skippable": true,
+      "text": "Jacob, Are you ok?",
+      "choices": [
+        { "text": "next", "next": "act2_survival_2_5" }
+      ]
+    },
+    {
+      "id": "act2_survival_2_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Yes, I drove off.",
+      "choices": [
+        { "text": "next", "next": "act2_escape_1" }
+      ]
+    },
+    {
+      "id": "act2_survival_3",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 20,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_notify_robert_end" }
+      ]
+    },
+    {
+      "id": "act2_notify_robert_end",
+      "conversation": "jacob",
+      "event": {
+        "type": "notify",
+        "targetConversation": "robert",
+        "text": "Robert: Sir?"
+      },
+      "choices": [
+        { "text": "next", "next": "robert_end_1" }
+      ]
+    },
+    {
+      "id": "robert_end_1",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Sir",
+      "choices": [
+        { "text": "next", "next": "robert_end_2" }
+      ]
+    },
+
+    {
+      "id": "robert_end_2",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Where is the boy?",
+      "choices": [
+        { "text": "next", "next": "robert_end_3" }
+      ]
+    },
+    {
+      "id": "robert_end_3",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Sir! I'm afraid to tell you this",
+      "choices": [
+        { "text": "next", "next": "robert_end_4" }
+      ]
+    },
+    {
+      "id": "robert_end_4",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "We lost him.",
+      "choices": [
+        { "text": "next", "next": "game_end_1" }
+      ]
+    },
+    {
+      "id": "game_end_1",
+      "conversation": "system",
+      "speaker": "SYSTEM",
+      "text": "",
+      "choices": []
+    },
+    {
+      "id": "act2_escape_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I got away.",
+      "waitTimeMinutes": 20,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_escape_2" }
+      ]
+    },
+    {
+      "id": "act2_escape_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Who are these people?",
+      "choices": [
+        { "text": "next", "next": "act2_escape_3" }
+      ]
+    },
+    {
+      "id": "act2_escape_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "People who don’t want your father’s trail reopened.",
+      "choices": [
+        { "text": "next", "next": "act2_escape_4" }
+      ]
+    },
+    {
+      "id": "act2_escape_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "And now they know you exist.",
+      "choices": [
+        { "text": "next", "next": "act2_escape_5" }
+      ]
+    },
+    {
+      "id": "act2_escape_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Steven, why do I feel like you expected this to happen?",
+      "choices": [
+        { "text": "next", "next": "act2_escape_6" }
+      ]
+    },
+    {
+      "id": "act2_escape_6",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "I didn’t.",
+      "choices": [
+        { "text": "next", "next": "act2_escape_7" }
+      ]
+    },
+    {
+      "id": "act2_escape_7",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "But we can’t stop now.",
+      "choices": [
+        { "text": "next", "next": "act2_notify_robert_2" }
+      ]
+    },
+    {
+      "id": "act2_notify_robert_2",
+      "conversation": "jacob",
+      "event": {
+        "type": "notify",
+        "targetConversation": "robert",
+        "text": "Robert: Sir, these people weren’t random."
+      },
+      "choices": [
+        { "text": "next", "next": "robert_7" }
+      ]
+    },
+    {
+      "id": "robert_7",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Sir, these people weren’t random.",
+      "choices": [
+        { "text": "next", "next": "robert_8" }
+      ]
+    },
+    {
+      "id": "robert_8",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Someone else is hunting too.",
+      "choices": [
+        { "text": "next", "next": "robert_choices5" }
+      ]
+    },
+    {
+      "id": "robert_choices5",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Hold on. There are a few ways this could go.",
+      "choices": [
+        { "text": "Follow at a distance. Stay invisible.", "next": "robert_track_1" },
+        { "text": "Get closer. I want photos.", "next": "robert_track_2" },
+        { "text": "If they show up again eliminate them.", "next": "robert_track_3" }
+      ]
+    },
+    {
+      "id": "robert_track_1",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Understood. I’ll stay in the shadows.",
+      "choices": [
+        { "text": "next", "next": "robert_merge_1" }
+      ]
+    },
+    {
+      "id": "robert_track_2",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Moving closer.",
+      "choices": [
+        { "text": "next", "next": "robert_track_2_2" }
+      ]
+    },
+    {
+      "id": "robert_track_2_2",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "media": "hooded_man_van",
+      "choices": [
+        { "text": "next", "next": "robert_merge_1" }
+      ]
+    },
+    {
+      "id": "robert_track_3",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "But sir This will escalate the situation.",
+      "choices": [
+        { "text": "next", "next": "robert_track_3_2" }
+      ]
+    },
+    {
+      "id": "robert_track_3_2",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Do it if necessary.",
+      "choices": [
+        { "text": "next", "next": "robert_track_3_3" }
+      ]
+    },
+    {
+      "id": "robert_track_3_3",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Okay! Sir.",
+      "choices": [
+        { "text": "next", "next": "robert_merge_1" }
+      ]
+    },
+    {
+      "id": "robert_merge_1",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "He’s driving toward the Quarry road.",
+      "choices": [
+        { "text": "next", "next": "robert_merge_2" }
+      ]
+    },
+    {
+      "id": "robert_merge_2",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "He’s shaken.",
+      "choices": [
+        { "text": "next", "next": "robert_merge_3" }
+      ]
+    },
+    {
+      "id": "robert_merge_3",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Keep an eye on them.",
+      "choices": [
+        { "text": "next", "next": "robert_merge_4" }
+      ]
+    },
+
+    {
+      "id": "robert_merge_4",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Always.",
+      "waitTimeMinutes": 60,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_resume_21" }
+      ]
+    },
+    {
+      "id": "act2_resume_21",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I found the location from the journal.",
+      "choices": [
+        { "text": "next", "next": "act2_resume_22" }
+      ]
+    },
+    {
+      "id": "act2_resume_22",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Look for the salt-mark symbol.",
+      "choices": [
+        { "text": "next", "next": "act2_resume_23" }
+      ]
+    },
+    {
+      "id": "act2_resume_23",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_resume_24" }
+      ]
+    },
+    {
+      "id": "act2_resume_24",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I’m in the location.",
+      "choices": [
+        {
+          "text": "next",
+          "next": "act2_resume_25"
+        }
+      ]
+    },
+    {
+      "id": "act2_resume_25",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "There’s a wooden bridge over a drop. It’s unstable.",
+      "choices": [
+        { "text": "next", "next": "act2_choices5" }
+      ]
+    },
+    {
+      "id": "act2_choices5",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Hold on. There are a few ways this could go.",
+      "choices": [
+        { "text": "Cross slowly. Test each plank.", "next": "act2_bridge_1" },
+        { "text": "Don’t cross. Find another route.", "next": "act2_bridge_2" },
+        { "text": "Run across—momentum is safer than hesitation.", "next": "act2_bridge_3" }
+      ]
+    },
+    {
+      "id": "act2_bridge_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Alright. I’m crossing slowly.",
+      "choices": [
+        { "text": "next", "next": "act2_bridge_1_wait" }
+      ]
+    },
+    {
+      "id": "act2_bridge_1_wait",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_bridge_1_2" }
+      ]
+    },
+    {
+      "id": "act2_bridge_1_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I tested each plank and I made it across.",
+      "choices": [
+        { "text": "next", "next": "act2_bridge_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_bridge_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I’m looking for another route.",
+      "choices": [
+        { "text": "next", "next": "act2_bridge_2_wait" }
+      ]
+    },
+    {
+      "id": "act2_bridge_2_wait",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_bridge_2_2" }
+      ]
+    },
+    {
+      "id": "act2_bridge_2_wait",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_bridge_2_2" }
+      ]
+    },
+    {
+      "id": "act2_bridge_2_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Found a way around. I’m across.",
+      "choices": [
+        { "text": "next", "next": "act2_bridge_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_bridge_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I’m running across now.",
+      "choices": [
+        { "text": "next", "next": "act2_bridge_3_steven" }
+      ]
+    },
+    {
+      "id": "act2_bridge_3_steven",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Wait! don’t rush it. Watch your footing.",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_bridge_3_2" }
+      ]
+    },
+    {
+      "id": "act2_bridge_3_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "A plank cracked under me, but I made it over.",
+      "choices": [
+        { "text": "next", "next": "act2_bridge_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_bridge_merge_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I’m over. There’s a tunnel ahead.",
+      "choices": [
+        { "text": "next", "next": "act2_bridge_merge_2" }
+      ]
+    },
+    {
+      "id": "act2_bridge_merge_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "It’s flooded.",
+      "choices": [
+        { "text": "next", "next": "act2_bridge_merge_3" }
+      ]
+    },
+    {
+      "id": "act2_bridge_merge_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Can you show me?",
+      "choices": [
+        { "text": "next", "next": "act2_tunnel_1" }
+      ]
+    },
+    {
+      "id": "act2_tunnel_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "flooded_tunnel",
+      "choices": [
+        { "text": "next", "next": "act2_choices6" }
+      ]
+    },
+    {
+      "id": "act2_choices6",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Hold on. There are a few ways this could go.",
+      "choices": [
+        { "text": "Don’t enter. Look for a side vent or ladder.", "next": "act2_tunnel_2" },
+        { "text": "Enter but keep one hand on the wall—count steps.", "next": "act2_tunnel_3" },
+        { "text": "Dive under quickly and push through.", "next": "act2_tunnel_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_tunnel_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I’ll look for another way.",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_tunnel_2_2" }
+      ]
+    },
+
+
+    {
+      "id": "act2_tunnel_2_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "text": "Found a side path. I'll go through.",
+      "choices": [
+        { "text": "next", "next": "act2_tunnel_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_tunnel_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I’m going in",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_tunnel_3_2" }
+      ]
+    },
+    {
+      "id": "act2_tunnel_3_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "It’s tight in here.",
+      "choices": [
+        { "text": "next", "next": "act2_tunnel_3_3" }
+      ]
+    },
+    {
+      "id": "act2_tunnel_3_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Be careful",
+      "choices": [
+        { "text": "next", "next": "act2_tunnel_3_4" }
+      ]
+    },
+    {
+      "id": "act2_tunnel_3_4",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeSeconds": 5,
+      "choices": [
+        { "text": "next", "next": "game_end_2" }
+      ]
+    },
+    {
+      "id": "game_end_2",
+      "conversation": "system",
+      "speaker": "SYSTEM",
+      "text": "",
+      "choices": []
+    },
+    {
+      "id": "act2_tunnel_merge_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "There’s a stone panel with the symbol carved in.",
+      "choices": [
+        { "text": "next", "next": "act2_tunnel_merge_2" }
+      ]
+    },
+    {
+      "id": "act2_tunnel_merge_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "That’s your father’s confirmation. You’re in the right place.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_1" }
+      ]
+    },
+    {
+      "id": "act2_recorder_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "There’s an old broken compass.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_2" }
+      ]
+    },
+    {
+      "id": "act2_recorder_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "And a small voice recorder.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_3" }
+      ]
+    },
+    {
+      "id": "act2_recorder_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Does it look recent?",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_4" }
+      ]
+    },
+    {
+      "id": "act2_recorder_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "No. But it’s protected and well sealed.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_5" }
+      ]
+    },
+    {
+      "id": "act2_recorder_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I’ll listen to it right now.",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_choices7" }
+      ]
+    },
+    {
+      "id": "act2_choices7",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "",
+      "choices": [
+        { "text": "Can you play it for me?", "next": "act2_recorder_play_1" },
+        { "text": "Don’t play it. Photograph it first.", "next": "act2_recorder_photo_1" },
+        { "text": "Leave it. It could be bait.", "next": "act2_recorder_7" }
+      ]
+    },
+    {
+      "id": "act2_recorder_play_1",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act2_recorder_play_2" }
+      ]
+    },
+    {
+      "id": "act2_recorder_play_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I can't really play it here",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_play_3" }
+      ]
+    },
+    {
+      "id": "act2_recorder_play_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "It’s too long.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_recorder_photo_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Let me take photos.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_6" }
+      ]
+    },
+    {
+      "id": "act2_recorder_6",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "tape_record_image",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_merge_1" }
+      ]
+    },
+    {
+      "id": "act2_recorder_7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Okay!",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_merge_1" }
+      ]
+    },
+
+    {
+      "id": "act2_recorder_merge_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "There’s another mark—pointing east.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_merge_2" }
+      ]
+    },
+    {
+      "id": "act2_recorder_merge_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Follow it.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_merge_3" }
+      ]
+    },
+    {
+      "id": "act2_recorder_merge_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "And Jacob, if you see anyone, you leave.",
+      "choices": [
+        { "text": "next", "next": "act2_recorder_merge_4" }
+      ]
+    },
+    {
+      "id": "act2_recorder_merge_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "text": "Okay!",
+      "choices": [
+        { "text": "next", "next": "act5_next" }
+      ]
+    },
+    {
+      "id": "act5_next",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I reached a stone chamber.",
+      "choices": [
+        { "text": "next", "next": "act5_1" }
+      ]
+    },
+    {
+      "id": "act5_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "The floor looks strange.",
+      "choices": [
+        { "text": "next", "next": "act5_2" }
+      ]
+    },
+    {
+      "id": "act5_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Show me.",
+      "choices": [
+        { "text": "next", "next": "act5_3" }
+      ]
+    },
+    {
+      "id": "act5_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "sand_floor",
+      "choices": [
+        { "text": "next", "next": "act5_4" }
+      ]
+    },
+    {
+      "id": "act5_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "That’s a trap. Don’t step randomly on anything.",
+      "choices": [
+        { "text": "next", "next": "act5_choice1" }
+      ]
+    },
+    {
+      "id": "act5_choice1",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "",
+      "choices": [
+        { "text": "Move around the dark tiles.", "next": "act5_cross_1" },
+        { "text": "Use a rope. Anchor it and slide across.", "next": "act5_cross_2" },
+        { "text": "Walk on the dark tiles.", "next": "act5_cross_3" }
+      ]
+    },
+    {
+      "id": "act5_cross_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "waitTimeMinutes": 20,
+      "skippable": true,
+      "text": "I’ll move carefully on the darker tiles.",
+      "choices": [
+        { "text": "next", "next": "act5_merge1" }
+      ]
+    },
+    {
+      "id": "act5_cross_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "waitTimeMinutes": 20,
+      "skippable": true,
+      "text": "I have a rope! I’ll anchor anchor it and slide across.",
+      "choices": [
+        { "text": "next", "next": "act5_merge1" }
+      ]
+    },
+    {
+    "id": "act5_cross_3",
+    "conversation": "jacob",
+    "speaker": "Jacob",
+    "text": "Okay! I'm going in.",
+    "choices": [
+      { "text": "next", "next": "act5_cross_3_fall" }
+    ]
+    },
+    {
+      "id": "act5_cross_3_fall",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Jacob, No Wait!",
+      "waitTimeSeconds": 3,
+      "choices": [
+        { "text": "next", "next": "act5_cross_3_fall_2" }
+      ]
+    },
+    {
+      "id": "act5_cross_3_fall_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Jacob!",
+      "choices": [
+        { "text": "next", "next": "act5_cross_3_fall_3" }
+      ]
+    },
+    {
+      "id": "act5_cross_3_fall_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Are you there?",
+      "choices": [
+        { "text": "next", "next": "game_end_3" }
+      ]
+    },
+    { "id": "game_end_3",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "choices": []
+    },
+    {
+      "id": "act5_merge1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I’m across.",
+      "choices": [
+        { "text": "next", "next": "act5_5" }
+      ]
+    },
+    {
+      "id": "act5_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I found a compass on the floor. It has my father’s initials.",
+      "choices": [
+        { "text": "next", "next": "act5_6" }
+      ]
+    },
+    {
+      "id": "act5_6",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Good. You'll need it.",
+      "choices": [
+        { "text": "next", "next": "act5_wait1" }
+      ]
+    },
+    {
+      "id": "act5_wait1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "",
+      "waitTimeMinutes": 3,
+      "skippable": true,
+      "choices": [
+        { "text": "Skip Time", "next": "act5_7" }
+      ]
+    },
+    {
+      "id": "act5_7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I also found a metal plate with scratched symbols. Like a cipher.",
+      "choices": [
+        { "text": "next", "next": "act5_8" }
+      ]
+    },
+    {
+      "id": "act5_8",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Take close-up photos.",
+      "choices": [
+        { "text": "next", "next": "act5_9" }
+      ]
+    },
+    {
+      "id": "act5_9",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "cipher_plate",
+      "choices": [
+        { "text": "next", "next": "act5_10" }
+      ]
+    },
+    {
+      "id": "act5_10",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Don’t try to solve it here. Keep moving.",
+      "choices": [
+        { "text": "next", "next": "act5_11" }
+      ]
+    },
+
+    {
+
+      "id": "act5_11",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Why are you rushing me, Steven?",
+      "choices": [
+        { "text": "next", "next": "act5_choice2" }
+      ]
+    },
+    {
+      "id": "act5_choice2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "",
+      "choices": [
+        { "text": "Because I’m worried about you.", "next": "act5_merge2" },
+        { "text": "Because we’re running out of time.", "next": "act5_merge2" },
+        { "text": "Because you don’t understand what this is.", "next": "act5_merge2" }
+      ]
+    },
+    {
+      "id": "act5_merge2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "There’s a new direction. The compass points to an old service road.",
+      "choices": [
+        { "text": "next", "next": "act6_start" }
+      ]
+    },
+    {
+      "id": "act6_start",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I’m in an abandoned facility.",
+      "choices": [
+        { "text": "next", "next": "act6_1" }
+      ]
+    },
+    {
+      "id": "act6_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "There are rusted signs and broken cameras.",
+      "choices": [
+        { "text": "next", "next": "act6_2" }
+      ]
+    },
+    {
+      "id": "act6_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Cameras?",
+      "choices": [
+        { "text": "next", "next": "act6_3" }
+      ]
+    },
+    {
+      "id": "act6_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Yeah, like security cameras.",
+      "choices": [
+        { "text": "next", "next": "act6_4" }
+      ]
+    },
+    {
+      "id": "act6_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Don’t touch anything. Solve the cipher first.",
+      "choices": [
+        { "text": "next", "next": "act6_5" }
+      ]
+    },
+    {
+      "id": "act6_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I think I can solve this. My father taught me simple codes as a kid.",
+      "choices": [
+        { "text": "next", "next": "act6_choice1" }
+      ]
+    },
+    {
+      "id": "act6_choice1",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "Decode it fully before moving.", "next": "act6_cipher_1" },
+        { "text": "Just skim for location hints.", "next": "act6_cipher_2" },
+        { "text": "If it's going to take time Ignore it keep following the compass.", "next": "act6_cipher_3" }
+      ]
+    },
+    {
+      "id": "act6_cipher_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I decoded a line",
+      "choices": [
+        { "text": "next", "next": "act6_cipher_1_2" }
+      ]
+    },
+    {
+      "id": "act6_cipher_1_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "“The shadow who follows me wears trust as disguise.”",
+      "choices": [
+        { "text": "next", "next": "act6_merge1" }
+      ]
+    },
+    {
+      "id": "act6_cipher_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "It mentions “Vault East.”",
+      "choices": [
+        { "text": "next", "next": "act6_merge1" }
+      ]
+    },
+    {
+      "id": "act6_cipher_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Okay",
+      "choices": [
+        { "text": "next", "next": "act6_merge1" }
+      ]
+    },
+    {
+      "id": "act6_merge1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Steven you’re not acting like a lawyer anymore.",
+      "choices": [
+        { "text": "next", "next": "act6_6" }
+      ]
+    },
+    {
+      "id": "act6_6",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Grief changes people.",
+      "choices": [
+        { "text": "next", "next": "act6_7" }
+      ]
+    },
+    {
+      "id": "act6_7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "That doesn’t answer my question.",
+      "choices": [
+        { "text": "next", "next": "act6_choice2" }
+      ]
+    },
+    {
+      "id": "act6_choice2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "",
+      "choices": [
+        { "text": "Focus, Jacob. I’m trying to help you survive.", "next": "act6_deflect_1" },
+        { "text": "Ask questions later. Move now.", "next": "act6_deflect_2" },
+        { "text": "Fine. You want truth? Your mother hid things from you.", "next": "act6_deflect_3" }
+      ]
+    },
+    {
+      "id": "act6_deflect_1",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Focus, Jacob. I’m trying to help you survive.",
+      "choices": [
+        { "text": "next", "next": "act6_merge2" }
+      ]
+    },
+
+    {
+      "id": "act6_deflect_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Ask questions later. Move now.",
+      "choices": [
+        { "text": "next", "next": "act6_merge2" }
+      ]
+    },
+    {
+      "id": "act6_deflect_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Fine. You want truth? I hide something from you.",
+      "choices": [
+        { "text": "next", "next": "act6_merge2" }
+      ]
+    },
+    {
+      "id": "act6_merge2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I found a sealed envelope in my father’s box.",
+      "choices": [
+        { "text": "next", "next": "act6_8" }
+      ]
+    },
+    {
+      "id": "act6_8",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "It’s addressed to nobody",
+      "choices": [
+        { "text": "next", "next": "act6_9" }
+      ]
+    },
+    {
+      "id": "act6_9",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Keep it. Don’t open it yet.",
+      "choices": [
+        { "text": "next", "next": "act6_10" }
+      ]
+    },
+    {
+      "id": "act6_10",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Why?",
+      "choices": [
+        { "text": "next", "next": "act6_11" }
+      ]
+    },
+    {
+      "id": "act6_11",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Because some messages change everything.",
+      "choices": [
+        { "text": "next", "next": "act7_start" }
+      ]
+    },
+    {
+      "id": "act7_start",
+      "event": {
+        "type": "notify",
+        "targetConversation": "robert",
+        "text": "Steven: Robert."
+      },
+      "choices": [
+        { "text": "next", "next": "act7_1" }
+      ]
+    },
+    {
+      "id": "act7_1",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Robert.",
+      "choices": [
+        { "text": "next", "next": "act7_2" }
+      ]
+    },
+    {
+      "id": "act7_2",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Is he alone?",
+      "choices": [
+        { "text": "next", "next": "act7_3" }
+      ]
+    },
+    {
+      "id": "act7_3",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Yes, Sir.",
+      "choices": [
+        { "text": "next", "next": "act7_4" }
+      ]
+    },
+    {
+      "id": "act7_4",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "He’s inside the facility.",
+      "choices": [
+        { "text": "next", "next": "act7_5" }
+      ]
+    },
+    {
+      "id": "act7_5",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "He stopped near an old locker.",
+      "choices": [
+        { "text": "next", "next": "act7_6" }
+      ]
+    },
+    {
+      "id": "act7_6",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "He picked something up.",
+      "choices": [
+        { "text": "next", "next": "act7_7" }
+      ]
+    },
+    {
+      "id": "act7_7",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "What is it?",
+      "choices": [
+        { "text": "next", "next": "act7_8" }
+      ]
+    },
+    {
+      "id": "act7_8",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "It looks like a document.",
+      "choices": [
+        { "text": "next", "next": "act7_choices1" }
+      ]
+    },
+    {
+      "id": "act7_choices1",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Hold on. There are a few ways this could go.",
+      "choices": [
+        { "text": "Do not let him open anything sealed.", "next": "act7_react_1" },
+        { "text": "If he tries to leave with it… stop him.", "next": "act7_react_2" },
+        { "text": "Stay back. I need to know how far he’s willing to go.", "next": "act7_react_3" }
+      ]
+    },
+    {
+      "id": "act7_react_1",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Do not let him read the document.",
+      "choices": [
+        { "text": "next", "next": "act7_react_1_2" }
+      ]
+    },
+    {
+      "id": "act7_react_1_2",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Create a distraction if you must.",
+      "choices": [
+        { "text": "next", "next": "act7_react_1_3" }
+      ]
+    },
+    {
+      "id": "act7_react_1_3",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "A noise. A movement. Anything.",
+      "choices": [
+        { "text": "next", "next": "act7_react_1_4" }
+      ]
+    },
+    {
+      "id": "act7_react_1_4",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Understood, Sir.",
+      "choices": [
+        { "text": "next", "next": "act7_react_1_5" }
+      ]
+    },
+    {
+      "id": "act7_react_1_5",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "I’ll trigger something near the west corridor.",
+      "choices": [
+        { "text": "next", "next": "act7_silent_1" }
+      ]
+    },
+    {
+      "id": "act7_react_2",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "If he tries to leave with it stop him.",
+      "choices": [
+        { "text": "next", "next": "act7_react_2_2" }
+      ]
+    },
+    {
+      "id": "act7_react_2_2",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "That document shouldn't not leave the building.",
+      "choices": [
+        { "text": "next", "next": "act7_react_2_3" }
+      ]
+    },
+    {
+      "id": "act7_react_2_3",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Noted Sir!",
+      "choices": [
+        { "text": "next", "next": "act7_silent_1" }
+      ]
+    },
+
+    {
+      "id": "act7_react_3",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Stay back. I need to know how far he’s willing to go.",
+      "choices": [
+        { "text": "next", "next": "act7_react_3_2" }
+      ]
+    },
+    {
+      "id": "act7_react_3_2",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Noted Sir!",
+      "choices": [
+        { "text": "next", "next": "act7_silent_1" }
+      ]
+    },
+    {
+      "id": "act7_silent_1",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 120,
+      "skippable": true,
+      "choices": [
+        { "text": "Skip Time", "next": "act7_silent_2" }
+      ]
+    },
+    {
+      "id": "act7_silent_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Jacob?",
+      "choices": [
+        { "text": "next", "next": "act7_silent_3" }
+      ]
+    },
+    {
+      "id": "act7_silent_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Answer me.",
+      "choices": [
+        { "text": "next", "next": "act7_silent_4" }
+      ]
+    },
+    {
+      "id": "act7_silent_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Are you there?",
+      "choices": [
+        { "text": "next", "next": "act7_10" }
+      ]
+    },
+    {
+      "id": "act7_10",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "He’s gone quiet.",
+      "choices": [
+        { "text": "next", "next": "act7_11" }
+      ]
+    },
+    {
+      "id": "act7_11",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Find him.",
+      "choices": [
+        { "text": "next", "next": "act7_12" }
+      ]
+    },
+    {
+      "id": "act7_12",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "I’m on it!",
+      "choices": [
+        { "text": "next", "next": "act7_13" }
+      ]
+    },
+    {
+      "id": "act7_13",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "waitTimeMinutes": 60,
+      "skippable": true,
+      "text": "car_image",
+      "choices": [
+        { "text": "next", "next": "act7_14" }
+      ]
+    },
+    {
+      "id": "act7_14",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "This is Jacob’s car.",
+      "choices": [
+        { "text": "next", "next": "act7_15" }
+      ]
+    },
+    {
+      "id": "act7_15",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "He’s moving alone.",
+      "choices": [
+        { "text": "next", "next": "act7_choices2" }
+      ]
+    },
+    {
+      "id": "act7_choices2",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "He’s moving alone.",
+      "choices": [
+        { "text": "Don’t let him see you.", "next": "act7_choice1_1" },
+        { "text": "Just delay him.", "next": "act7_choice2_1" },
+        { "text": "If he becomes a problem…", "next": "act7_choice3_1" }
+      ]
+    },
+    {
+      "id": "act7_choice1_1",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Stay on him.",
+      "choices": [{ "text": "next", "next": "act7_choice1_2" }]
+    },
+    {
+      "id": "act7_choice1_2",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "No contact.",
+      "choices": [{ "text": "next", "next": "act7_choice1_3" }]
+    },
+    {
+      "id": "act7_choice1_3",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "I want him unaware of your presence.",
+      "choices": [{ "text": "next", "next": "act7_choice1_4" }]
+    },
+    {
+      "id": "act7_choice1_4",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Understood.",
+      "choices": [{ "text": "next", "next": "act7_choice1_5" }]
+    },
+    {
+      "id": "act7_choice1_5",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Understood.",
+      "choices": [{ "text": "next", "next": "act7_choice1_6" }]
+    },
+    {
+      "id": "act7_choice1_6",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "I'm keeping my distance.",
+      "choices": [{ "text": "next", "next": "act7_choice1_7" }]
+    },
+    {
+      "id": "act7_choice1_7",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "waitTimeMinutes": 60,
+      "skippable": true,
+      "text": "He’s moving carefully, like he feels something.",
+      "choices": [{ "text": "next", "next": "act7_merge_1" }]
+    },
+    {
+      "id": "act7_choice2_1",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Just delay him.",
+      "choices": [{ "text": "next", "next": "act7_choice2_2" }]
+    },
+    {
+      "id": "act7_choice2_2",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Nothing obvious.",
+      "choices": [{ "text": "next", "next": "act7_choice2_3" }]
+    },
+    {
+      "id": "act7_choice2_3",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "I can damage the east stairwell railing.",
+      "choices": [{ "text": "next", "next": "act7_choice2_4" }]
+    },
+    {
+      "id": "act7_choice2_4",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Or shift debris in the corridor.",
+      "choices": [{ "text": "next", "next": "act7_choice2_5" }]
+    },
+    {
+      "id": "act7_choice2_5",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Do what you want just make it look natural.",
+      "choices": [{ "text": "next", "next": "act7_choice2_6" }]
+    },
+    {
+      "id": "act7_choice2_6",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Understood.",
+      "choices": [{ "text": "next", "next": "act7_merge_1" }]
+    },
+    {
+      "id": "act7_choice3_1",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "If he becomes a problem…",
+      "choices": [{ "text": "next", "next": "act7_choice3_2" }]
+    },
+    {
+      "id": "act7_choice3_2",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "deal with it.",
+      "choices": [{ "text": "next", "next": "act7_choice3_3" }]
+    },
+    {
+      "id": "act7_choice3_3",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Confirming?",
+      "choices": [{ "text": "next", "next": "act7_choice3_4" }]
+    },
+    {
+      "id": "act7_choice3_4",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Only if necessary.",
+      "choices": [{ "text": "next", "next": "act7_choice3_5" }]
+    },
+    {
+      "id": "act7_choice3_5",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Don’t hesitate.",
+      "choices": [{ "text": "next", "next": "act7_choice3_6" }]
+    },
+    {
+      "id": "act7_choice3_6",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Understood.",
+      "choices": [{ "text": "next", "next": "act7_merge_1" }]
+    },
+    {
+      "id": "act7_merge_1",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "He entered the east perimeter.",
+      "choices": [{ "text": "next", "next": "act7_merge_2" }]
+    },
+    {
+      "id": "act7_merge_2",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Cameras are dead here.",
+      "choices": [{ "text": "next", "next": "act7_merge_3" }]
+    },
+    {
+      "id": "act7_merge_3",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Then make them alive.",
+      "choices": [{ "text": "next", "next": "act7_merge_4" }]
+    },
+    {
+      "id": "act7_merge_4",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "There’s an old network node still wired to interior feeds.",
+      "choices": [{ "text": "next", "next": "act7_merge_5" }]
+    },
+    {
+      "id": "act7_merge_5",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "I can tap into it. Give me five minutes.",
+      "choices": [{ "text": "next", "next": "act7_wait_1" }]
+    },
+    {
+      "id": "act7_wait_1",
+      "conversation": "robert",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "choices": [{ "text": "next", "next": "act7_merge_6" }]
+    },
+    {
+      "id": "act7_merge_6",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Feed is live.",
+      "choices": [{ "text": "next", "next": "act7_merge_7" }]
+    },
+    {
+      "id": "act7_merge_7",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "I’ve got him.",
+      "choices": [{ "text": "next", "next": "act7_merge_8" }]
+    },
+    {
+      "id": "act7_merge_8",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "media": "dim_corridor_capture",
+      "choices": [{ "text": "next", "next": "act7_merge_9" }]
+    },
+    {
+      "id": "act7_merge_9",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Found something.",
+      "choices": [{ "text": "next", "next": "act7_merge_10" }]
+    },
+    {
+      "id": "act7_merge_10",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "Old security system… barely working.",
+      "choices": [{ "text": "next", "next": "act7_merge_11" }]
+    },
+    {
+      "id": "act7_merge_11",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "This is a still from it.",
+      "choices": [{ "text": "next", "next": "act7_merge_12" }]
+    },
+
+
+    {
+      "id": "act7_merge_12",
+      "conversation": "robert",
+      "speaker": "Robert",
+      "text": "He’s already inside.",
+      "choices": [{ "text": "next", "next": "act7_merge_13" }]
+    },
+    {
+      "id": "act7_merge_13",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Then we’re late.",
+      "choices": [{ "text": "next", "next": "act7_merge_14" }]
+    },
+    {
+      "id": "act7_merge_14",
+      "conversation": "robert",
+      "speaker": "Steven",
+      "text": "Stay on him.",
+      "choices": [{ "text": "next", "next": "act7_wait_2" }]
+    },
+    {
+      "id": "act7_wait_2",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 60,
+      "skippable": true,
+      "choices": [{ "text": "next", "next": "act7_jacob_1" }]
+    },
+    {
+      "id": "act7_jacob_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Steven",
+      "choices": [{ "text": "next", "next": "act7_jacob_2" }]
+    },
+    {
+      "id": "act7_jacob_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I went through the letter.",
+      "choices": [{ "text": "next", "next": "act7_jacob_3" }]
+    },
+    {
+      "id": "act7_jacob_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I think I got it wrong before.",
+      "choices": [{ "text": "next", "next": "act7_jacob_4" }]
+    },
+    {
+      "id": "act7_jacob_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "It’s not directions.",
+      "choices": [{ "text": "next", "next": "act7_jacob_5" }]
+    },
+    {
+      "id": "act7_jacob_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "It’s a message.",
+      "choices": [{ "text": "next", "next": "act7_jacob_6" }]
+    },
+    {
+      "id": "act7_jacob_6",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "This was left for me to find.",
+      "choices": [{ "text": "next", "next": "act7_jacob_7" }]
+    },
+    {
+      "id": "act7_jacob_7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "You knew about this, didn’t you?",
+      "choices": [{ "text": "next", "next": "act7_jacob_8" }]
+    },
+    {
+      "id": "act7_jacob_8",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "This whole thing",
+      "choices": [{ "text": "next", "next": "act7_jacob_9" }]
+    },
+    {
+      "id": "act7_jacob_9",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "wasn’t about helping me.",
+      "choices": [{ "text": "next", "next": "act7_jacob_10" }]
+    },
+    {
+      "id": "act7_jacob_10",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "It was about getting here.",
+      "choices": [{ "text": "next", "next": "act7_choices3" }]
+    },
+    {
+      "id": "act7_choices3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "",
+      "choices": [
+        { "text": "Jacob let me explain.", "next": "act7_confess_p1" },
+        { "text": "…", "next": "act7_confess_p2" },
+        { "text": "I think there are more important things you should focus on.", "next": "act7_confess_p3" }
+      ]
+    },
+    {
+      "id": "act7_confess_p1",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "I wasn’t working with your father that’s true.",
+      "choices": [{ "text": "next", "next": "act7_confess_2" }]
+    },
+    {
+      "id": "act7_confess_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "I was following what he found.",
+      "choices": [{ "text": "next", "next": "act7_confess_3" }]
+    },
+    {
+      "id": "act7_confess_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "You used me.",
+      "choices": [{ "text": "next", "next": "act7_confess_4" }]
+    },
+    {
+      "id": "act7_confess_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "I gave you a way in.",
+      "choices": [{ "text": "next", "next": "act7_confess_5" }]
+    },
+    {
+      "id": "act7_confess_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "That’s not the same thing.",
+      "choices": [{ "text": "next", "next": "act7_confess_6" }]
+    },
+    {
+      "id": "act7_confess_6",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "No.",
+      "choices": [{ "text": "next", "next": "act7_confess_7" }]
+    },
+    {
+      "id": "act7_confess_7",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "It isn’t.",
+      "choices": [{ "text": "next", "next": "act7_confess_8" }]
+    },
+    {
+      "id": "act7_confess_8",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "That another level of manipulation I can’t bear!",
+      "choices": [{ "text": "next", "next": "act7_confess_9" }]
+    },
+    {
+      "id": "act7_confess_9",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Bye Steven!",
+      "choices": [{ "text": "next", "next": "act7_confess_10" }]
+    },
+    {
+      "id": "act7_confess_10",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "And lose this number!",
+      "choices": [{ "text": "next", "next": "act7_confess_11" }]
+    },
+    {
+      "id": "act7_confess_11",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Jacob Wait!",
+      "choices": [{ "text": "next", "next": "act7_confess_12" }]
+    },
+    {
+      "id": "act7_confess_12",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "you don’t have to forgive me.",
+      "choices": [{ "text": "next", "next": "act7_confess_13" }]
+    },
+    {
+      "id": "act7_confess_13",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "but you’re right and I’m truly.",
+      "choices": [{ "text": "next", "next": "act7_confess_14" }]
+    },
+    {
+      "id": "act7_confess_14",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "but you need to understand that I’m truly sorry and I can’t do anything but apologise",
+      "choices": [{ "text": "next", "next": "act7_confess_15" }]
+    },
+    {
+      "id": "act7_confess_15",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Look you don’t have to finish this.",
+      "choices": [{ "text": "next", "next": "act7_confess_16" }]
+    },
+    {
+      "id": "act7_confess_16",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "I don’t need anything related to the treasure.",
+      "choices": [{ "text": "next", "next": "act7_confess_17" }]
+    },
+    {
+      "id": "act7_confess_17",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Jacob I’ve grown to find you as a son to me",
+      "choices": [{ "text": "next", "next": "act7_confess_18" }]
+    },
+    {
+      "id": "act7_confess_18",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "and maybe being in contact with you made me grow such a bond.",
+      "choices": [{ "text": "next", "next": "act7_confess_19" }]
+    },
+    {
+      "id": "act7_confess_19",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "listen if you need help with continuing the hunt. I would help you",
+      "choices": [{ "text": "next", "next": "act7_confess_20" }]
+    },
+
+
+
+
+
+    {
+      "id": "act7_confess_20",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "And if you don’t that’s fine too!",
+      "choices": [{ "text": "next", "next": "act7_confess_21" }]
+    },
+    {
+      "id": "act7_confess_21",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "and I don’t mind signing away every right to whatever this hunt may offer me.",
+      "choices": [{ "text": "next", "next": "act7_wait_3" }]
+    },
+    {
+      "id": "act7_wait_3",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 120,
+      "skippable": true,
+      "choices": [{ "text": "next", "next": "act7_confess_22" }]
+    },
+    {
+      "id": "act7_confess_22",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Jacob!",
+      "choices": [{ "text": "next", "next": "act7_confess_23" }]
+    },
+    {
+      "id": "act7_confess_23",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Are you still there",
+      "choices": [{ "text": "next", "next": "act7_wait_4" }]
+    },
+    {
+      "id": "act7_wait_4",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 120,
+      "skippable": true,
+      "choices": [{ "text": "next", "next": "act7_confess_24" }]
+    },
+    {
+      "id": "act7_confess_24",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "You said you would help me right?",
+      "choices": [{"text": "next", "next": "act7_confess_25"}]
+    },
+    {
+      "id": "act7_confess_25",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Yes",
+      "choices": [{"text": "next", "next": "act7_confess_26"}]
+    },
+    {
+      "id": "act7_confess_26",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "then let’s finish what we started!",
+      "choices": [{"text": "next", "next": "act7_confess_27"}]
+    },
+    {
+      "id": "act7_confess_27",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "I’m glad to hear that",
+      "choices": [{"text": "next", "next": "act7_merge_wait_1"}]
+    },
+    {
+      "id": "act7_confess_p2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "like what?",
+      "choices": [{"text": "next", "next": "act7_confess2"}]
+    },
+    {
+      "id": "act7_confess2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "now think about this for a bit",
+      "choices": [{"text": "next", "next": "act7_confess3"}]
+    },
+    {
+      "id": "act7_confess3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "if you go through with finding the treasure we could split everything.",
+      "choices": [{"text": "next", "next": "act7_confess4"}]
+    },
+    {
+      "id": "act7_confess4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "And why would I split it with you?",
+      "choices": [{"text": "next", "next": "act7_confess5"}]
+    },
+    {
+      "id": "act7_confess5",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "because I helped you get there!",
+      "choices": [{"text": "next", "next": "act7_confess6"}]
+    },
+    {
+      "id": "act7_confess6",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "It’s your call!",
+      "choices": [{"text": "next", "next": "act7_confess7"}]
+    },
+    {
+      "id": "act7_confess7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "or else what?",
+      "choices": [{"text": "next", "next": "act7_confess8"}]
+    },
+    {
+      "id": "act7_confess8",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 1,
+      "skippable": true,
+      "choices": [{ "text": "next", "next": "act7_confess9" }]
+    },
+    {
+      "id": "act7_confess9",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "or else I end your life!",
+      "choices": [{"text": "next", "next": "act7_confess10"}]
+    },
+    {
+      "id": "act7_confess10",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "I got eyes on you Jacob!",
+      "choices": [{"text": "next", "next": "act7_confess11"}]
+    },
+    {
+      "id": "act7_confess11",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "robert_tied_to_chair",
+      "choices": [
+        { "text": "next", "next": "act7_confess12" }
+      ]
+    },
+    {
+      "id": "act7_confess12",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Do you mean Him?",
+      "choices": [{"text": "next", "next": "act7_confess13"}]
+    },
+    {
+      "id": "act7_confess13",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "here is how this is going to go!",
+      "choices": [{"text": "next", "next": "act7_confess14"}]
+    },
+    {
+      "id": "act7_confess14",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "You’re going to help me get to the treasure or he dies!",
+      "choices": [{"text": "next", "next": "act7_confess15"}]
+    },
+    {
+      "id": "act7_confess15",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Kill him!",
+      "choices": [{"text": "next", "next": "act7_confess16"}]
+    },
+    {
+      "id": "act7_confess16",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "No Wait! I’ll do it for you!",
+      "choices": [{"text": "next", "next": "game_end_4"}]
+    },
+    {
+      "id": "game_end_4",
+      "conversation": "system",
+      "speaker": "SYSTEM",
+      "text": "",
+      "choices": []
+    },
+
+
+    {
+      "id": "act7_confess_p3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Yes! You’re right.",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_1" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Yeah, I’m going to leave.",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_2" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Goodluck in your journey!",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_3" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_3",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Do you really want to leave now?",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_4" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "I mean you’re halfway there already.",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_5" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Why would I want to go after something you want to take?",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_6" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_6",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Just go find it yourself.",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_7" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_7",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "For you this isn’t just money and wealth.",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_8" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_8",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "It’s rather fulfilling your father’s legacy!",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_9" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_9",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "I guide you and you find the treasure, then we split it!",
+      "choices": [
+        { "text": "next", "next": "act7_confess_wait_1" }
+      ]
+    },
+    {
+      "id": "act7_confess_wait_1",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_10" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_10",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I’ll think about it.",
+      "choices": [
+        { "text": "next", "next": "act7_confess_p3_11" }
+      ]
+    },
+    {
+      "id": "act7_confess_p3_11",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "But I don’t promise you anything.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_wait_1" }
+      ]
+    },
+    {
+      "id": "act7_merge_wait_1",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 120,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act7_merge_1" }
+      ]
+    },
+    {
+      "id": "act7_merge_1",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Jacob?",
+      "choices": [
+        { "text": "next", "next": "act7_merge_2" }
+      ]
+    },
+    {
+      "id": "act7_merge_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Are you still there?",
+      "choices": [
+        { "text": "next", "next": "act7_merge_wait_2" }
+      ]
+    },
+    {
+      "id": "act7_merge_wait_2",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "Silence...",
+      "waitTimeMinutes": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act7_merge_3" }
+      ]
+    },
+    {
+      "id": "act7_merge_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I kept going.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_4" }
+      ]
+    },
+    {
+      "id": "act7_merge_4",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I didn’t stop.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_5" }
+      ]
+    },
+    {
+      "id": "act7_merge_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I needed to see it through… for myself.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_6" }
+      ]
+    },
+    {
+      "id": "act7_merge_6",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I found something.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_7" }
+      ]
+    },
+    {
+      "id": "act7_merge_7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "It’s deeper than everything before.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_media_1" }
+      ]
+    },
+    {
+      "id": "act7_merge_media_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "narrow_passage",
+      "choices": [
+        { "text": "next", "next": "act7_merge_8" }
+      ]
+    },
+    {
+      "id": "act7_merge_8",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Where does it lead?",
+      "choices": [
+        { "text": "next", "next": "act7_merge_9" }
+      ]
+    },
+    {
+      "id": "act7_merge_9",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I don’t know yet.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_10" }
+      ]
+    },
+    {
+      "id": "act7_merge_10",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "But this feels like the end.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_wait_3" }
+      ]
+    },
+
+
+    {
+      "id": "act7_merge_wait_3",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act7_merge_11" }
+      ]
+    },
+    {
+      "id": "act7_merge_11",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "There’s a door.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_12" }
+      ]
+    },
+    {
+      "id": "act7_merge_12",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Not like the others.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_13" }
+      ]
+    },
+    {
+      "id": "act7_merge_13",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "This one, it’s sealed.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_media_2" }
+      ]
+    },
+    {
+      "id": "act7_merge_media_2",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "vault_door",
+      "choices": [
+        { "text": "next", "next": "act7_merge_14" }
+      ]
+    },
+    {
+      "id": "act7_merge_14",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "The compass… it fits here.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_wait_4" }
+      ]
+    },
+    {
+      "id": "act7_merge_wait_4",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 3,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act7_merge_15" }
+      ]
+    },
+    {
+      "id": "act7_merge_15",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Steven… this was the key the whole time.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_16" }
+      ]
+    },
+    {
+      "id": "act7_merge_16",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "It’s moving… the door is opening.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_wait_6" }
+      ]
+    },
+    {
+      "id": "act7_merge_wait_6",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 10,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "act7_merge_17" }
+      ]
+    },
+    {
+      "id": "act7_merge_17",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I’m inside.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_18" }
+      ]
+    },
+    {
+      "id": "act7_merge_18",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "It’s real the treasure is actually here.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_media_3" }
+      ]
+    },
+    {
+      "id": "act7_merge_media_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "media": "treasure_vault",
+      "choices": [
+        { "text": "next", "next": "act7_merge_19" }
+      ]
+    },
+    {
+      "id": "act7_merge_19",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "My father… he wasn’t chasing a myth.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_20" }
+      ]
+    },
+    {
+      "id": "act7_merge_20",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "You brought me here.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_21" }
+      ]
+    },
+    {
+      "id": "act7_merge_21",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Whether I trusted you or not… you were part of this.",
+      "choices": [
+        { "text": "next", "next": "act7_merge_22" }
+      ]
+    },
+    {
+      "id": "act7_merge_22",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "So tell me, Steven… what happens now?",
+      "choices": [
+        { "text": "Take it. It was always yours.", "next": "game_end_hero" },
+        { "text": "You’re not leaving that place with it.", "next": "game_end_control" }
+      ]
+    },
+    {
+      "id": "game_end_hero",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "After everything?",
+      "choices": [
+        { "text": "next", "next": "game_end_hero_1" }
+      ]
+    },
+    {
+      "id": "game_end_hero_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "You’re just letting me walk away?",
+      "choices": [
+        { "text": "next", "next": "game_end_hero_2" }
+      ]
+    },
+    {
+      "id": "game_end_hero_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "This was never mine to take.",
+      "choices": [
+        { "text": "next", "next": "game_end_hero_wait" }
+      ]
+    },
+    {
+      "id": "game_end_hero_wait",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 5,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "game_end_hero_3" }
+      ]
+    },
+    {
+      "id": "game_end_hero_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I don’t understand you.",
+      "choices": [
+        { "text": "next", "next": "game_end_hero_4" }
+      ]
+    },
+    {
+      "id": "game_end_hero_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "You don’t have to.",
+      "choices": [
+        { "text": "next", "next": "game_end_hero_5" }
+      ]
+    },
+    {
+      "id": "game_end_hero_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I’m leaving.",
+      "choices": [
+        { "text": "next", "next": "game_end_hero_6" }
+      ]
+    },
+    {
+      "id": "game_end_hero_6",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "With it and with his story.",
+      "choices": [
+        { "text": "next", "next": "game_end_hero_7" }
+      ]
+    },
+    {
+      "id": "game_end_hero_7",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Thank you, Steven.",
+      "choices": [
+        { "text": "next", "next": "game_end_hero_8" }
+      ]
+    },
+    {
+      "id": "game_end_hero_8",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Congratulations on your win.",
+      "choices": [
+        { "text": "next", "next": "game_end_5"}
+      ]
+    },
+    {
+      "id": "game_end_5",
+      "conversation": "system",
+      "speaker": "SYSTEM",
+      "text": "",
+      "choices": []
+    },
+    {
+      "id": "game_end_control",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I had a feeling.",
+      "choices": [
+        { "text": "next", "next": "game_end_control_1" }
+      ]
+    },
+    {
+      "id": "game_end_control_1",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "This wasn’t about helping me.",
+      "choices": [
+        { "text": "next", "next": "game_end_control_2" }
+      ]
+    },
+    {
+      "id": "game_end_control_2",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "Step away from it.",
+      "choices": [
+        { "text": "next", "next": "game_end_control_3" }
+      ]
+    },
+    {
+      "id": "game_end_control_3",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Or what?",
+      "choices": [
+        { "text": "next", "next": "game_end_control_wait" }
+      ]
+    },
+
+    {
+      "id": "game_end_control_wait",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeMinutes": 2,
+      "skippable": true,
+      "choices": [
+        { "text": "next", "next": "game_end_control_4" }
+      ]
+    },
+
+    {
+      "id": "game_end_control_4",
+      "conversation": "jacob",
+      "speaker": "Steven",
+      "text": "You’re not walking out of there.",
+      "choices": [
+        { "text": "next", "next": "game_end_control_5" }
+      ]
+    },
+    {
+      "id": "game_end_control_5",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Then I guess",
+      "choices": [
+        { "text": "next", "next": "game_end_control_6" }
+      ]
+    },
+    {
+      "id": "game_end_control_6",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "I end it where he did.",
+      "choices": [
+        { "text": "next", "next": "game_end_control_7" }
+      ]
+    },
+
+    {
+      "id": "game_end_control_7",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "Connection unstable…",
+      "choices": [
+        { "text": "next", "next": "game_end_control_8" }
+      ]
+    },
+    {
+      "id": "game_end_control_8",
+      "conversation": "jacob",
+      "speaker": "Jacob",
+      "text": "Steven!",
+      "choices": [
+        { "text": "next", "next": "game_end_control_silence" }
+      ]
+    },
+
+    {
+      "id": "game_end_control_silence",
+      "conversation": "jacob",
+      "speaker": "SYSTEM",
+      "text": "",
+      "waitTimeSeconds": 10,
+      "choices": [
+        { "text": "next", "next": "game_end_6" }
+      ]
+    },
+    {
+      "id": "game_end_6",
+      "conversation": "system",
+      "speaker": "SYSTEM",
+      "text": "",
+      "choices": []
+    }
+  ]
+}
